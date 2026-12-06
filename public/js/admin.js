@@ -55,7 +55,7 @@
         button('Mở', () => window.open(link, '_blank', 'noopener')),
       ];
       if (navigator.share) actions.push(button('Chia sẻ', async () => {
-        try { await navigator.share({ title: 'Thiệp cưới Mai & Quang', text: 'Kính mời ' + g.name, url: link }); markSent(g); } catch {}
+        try { await navigator.share({ title: 'Thiệp cưới Mai & Quang', text: 'Kính gửi ' + g.name, url: link }); markSent(g); } catch {}
       }));
       actions.push(button('Xoá', () => {
         if (!confirm('Xoá "' + g.name + '" khỏi danh sách?')) return;

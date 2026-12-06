@@ -1,6 +1,6 @@
 /* Copy and data per URL variant: ?v=b (bride, default) | ?v=g (groom), ?a=p (parents' formal wording). */
 const invitationVersion=document.documentElement.dataset.version;
-// ?to=Tên người nhận -> "Kính mời: …" / "To: …" above the envelope (text only, max 80 chars).
+// ?to=Tên người nhận -> "Kính gửi: …" / "To: …" above the envelope (text only, max 80 chars).
 const invitationRecipient=(new URLSearchParams(location.search).get('to')||'').trim().slice(0,80);
 if(invitationRecipient){
  document.querySelector('#recipientName').textContent=invitationRecipient;
