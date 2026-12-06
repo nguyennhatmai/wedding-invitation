@@ -14,6 +14,7 @@ a timeline, an RSVP form saved to a Google Sheet, and walking pets.
 | `&a=p` | Formal wording for parents' guests ("quý khách" instead of "bạn"); combine with either side |
 | `&x=anh` | Replaces "bạn" everywhere in the Vietnamese copy (e.g. anh, chị, em, anh chị); friends wording only, ignored with `a=p` |
 | `&w=chúng em` | Replaces "chúng mình" everywhere, keeping caps ("CHÚNG MÌNH SẮP KẾT HÔN" → "CHÚNG EM SẮP KẾT HÔN"); friends wording only |
+| `&game=1` / `&game=0` | Cat game: `1` brings the first pet ~3 s after the photo is revealed (even with reduced motion); `0` turns it off. Default: a pet visits every 18–45 s, triple-tap to summon |
 | `&to=Tên` | Replaces "MỘT LỜI MỜI TỪ TRÁI TIM" above the envelope with "Kính mời Tên" (parents: "Trân trọng kính mời Tên") / "Dear Tên", e.g. `?v=b&to=Anh%20Minh%20%26%20Chị%20Lan` |
 
 The variant is set on `<html data-version>` by an inline script in `<head>` (so CSS can theme before paint);
