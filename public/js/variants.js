@@ -30,20 +30,23 @@ if(invitationRecipient){
  document.querySelector('.intro .en').replaceChildren(...line('Dear'));
  document.querySelector('.intro').classList.add('has-recipient');
 }
-// In "Trân trọng mời bạn … của chúng mình." and "Hẹn gặp bạn … của chúng mình." (friends wording only; text only, max 30 chars):
+// Forms of address across all Vietnamese copy (friends wording only; text only, max 30 chars; keeps CAPS / Capitalised):
 //  ?x=anh / chị / em / anh chị … replaces "bạn";  ?w=chúng em / chúng con / tụi mình … replaces "chúng mình".
-const invitationPronoun=(new URLSearchParams(location.search).get('x')||'').trim().slice(0,30);
-const invitationSelf=(new URLSearchParams(location.search).get('w')||'').trim().slice(0,30);
-if((invitationPronoun||invitationSelf)&&invitationAudience!=='p'){
+const addressParam=k=>(new URLSearchParams(location.search).get(k)||'').normalize('NFC').trim().slice(0,30);
+const invitationPronoun=invitationAudience==='p'?'':addressParam('x');
+const invitationSelf=invitationAudience==='p'?'':addressParam('w');
+window.personalizeVi=text=>{
+ const swap=(t,word,by)=>!by?t:t.replace(new RegExp('(?<!\\p{L})('+word+')(?!\\p{L})','giu'),m=>
+  m===m.toLocaleUpperCase('vi')?by.toLocaleUpperCase('vi'):m[0]!==m[0].toLocaleLowerCase('vi')?by[0].toLocaleUpperCase('vi')+by.slice(1):by);
+ return swap(swap(text,'chúng mình',invitationSelf),'bạn',invitationPronoun);
+};
+if(invitationPronoun||invitationSelf){
  document.querySelectorAll('.vi').forEach(span=>{
-  if(!/^(Trân trọng mời|Hẹn gặp) bạn/.test(span.textContent)) return;
   const walker=document.createTreeWalker(span,NodeFilter.SHOW_TEXT);
-  for(let node;(node=walker.nextNode());){
-   if(invitationPronoun) node.nodeValue=node.nodeValue.replace(/(Trân trọng mời|Hẹn gặp) bạn/,(_,verb)=>verb+' '+invitationPronoun);
-   if(invitationSelf) node.nodeValue=node.nodeValue.replace(/chúng mình/,()=>invitationSelf);
-  }
+  for(let node;(node=walker.nextNode());) if(!node.parentElement.closest(".recipient-name")) node.nodeValue=personalizeVi(node.nodeValue);
  });
 }
+
 
 if(invitationVersion==='g'){
  const groomTimes=['16:00','16:30','16:45','18:00'];

@@ -12,8 +12,8 @@ a timeline, an RSVP form saved to a Google Sheet, and walking pets.
 | `?v=b` (default) | Bride's side: "M & Q", burgundy envelope, reception 10:00 at 130 QL21A, Thôn 4, Hòa Lạc |
 | `?v=g` | Groom's side: "Q & M", coral envelope, ceremony 16:30 at Thôn 7, Hòa Lạc, groom's family listed first |
 | `&a=p` | Formal wording for parents' guests ("quý khách" instead of "bạn"); combine with either side |
-| `&x=anh` | Replaces "bạn" in "Trân trọng mời bạn…" and "Hẹn gặp bạn…" (e.g. anh, chị, em, anh chị); friends wording only, ignored with `a=p` |
-| `&w=chúng em` | Replaces "chúng mình" in those same two lines (e.g. chúng em, chúng con, tụi mình); friends wording only |
+| `&x=anh` | Replaces "bạn" everywhere in the Vietnamese copy (e.g. anh, chị, em, anh chị); friends wording only, ignored with `a=p` |
+| `&w=chúng em` | Replaces "chúng mình" everywhere, keeping caps ("CHÚNG MÌNH SẮP KẾT HÔN" → "CHÚNG EM SẮP KẾT HÔN"); friends wording only |
 | `&to=Tên` | Replaces "MỘT LỜI MỜI TỪ TRÁI TIM" above the envelope with "Kính mời Tên" (parents: "Trân trọng kính mời Tên") / "Dear Tên", e.g. `?v=b&to=Anh%20Minh%20%26%20Chị%20Lan` |
 
 The variant is set on `<html data-version>` by an inline script in `<head>` (so CSS can theme before paint);
