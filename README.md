@@ -12,6 +12,7 @@ a timeline, an RSVP form saved to a Google Sheet, and walking pets.
 | `?v=b` (default) | Bride's side: "M & Q", burgundy envelope, reception 10:00 at 130 QL21A, Thôn 4, Hòa Lạc |
 | `?v=g` | Groom's side: "Q & M", coral envelope, ceremony 16:30 at Thôn 7, Hòa Lạc, groom's family listed first |
 | `&a=p` | Formal wording for parents' guests ("quý khách" instead of "bạn"); combine with either side |
+| `&to=Tên` | Shows "Kính mời: Tên" / "To: Tên" above the envelope, e.g. `?v=b&to=Anh%20Minh%20%26%20Chị%20Lan` |
 
 The variant is set on `<html data-version>` by an inline script in `<head>` (so CSS can theme before paint);
 the copy is then swapped by `js/variants.js`.
@@ -22,6 +23,7 @@ the copy is then swapped by `js/variants.js`.
 wedding-invitation/
 ├── public/                     # The static site (everything a browser loads)
 │   ├── index.html              # Markup: shared by both variants
+│   ├── admin.html              # Guest list + personalised link generator (css/admin.css, js/admin.js)
 │   ├── css/style.css           # All styles; groom theme via html[data-version="g"]
 │   ├── js/
 │   │   ├── config.js           # RSVP_ENDPOINT: the Google Apps Script web-app URL
@@ -58,6 +60,12 @@ wedding-invitation/
 
 Text is bilingual inline: each string is `<span class="vi">…</span><span class="en">…</span>`, and
 `body[data-lang]` hides the other language.
+
+## Admin: guest links
+
+Open `/admin.html` (e.g. https://nguyennhatmai.github.io/wedding-invitation/admin.html) to enter recipients.
+Each guest gets a link like `?v=b&a=p&to=Tên`; copy/share it and tick "Đã gửi" to track who has it.
+The list is stored only in that browser's localStorage. Use **Xuất CSV / Nhập CSV** to back up or move it.
 
 ## Develop
 

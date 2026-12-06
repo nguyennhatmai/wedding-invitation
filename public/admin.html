@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Quản lý khách mời · Mai & Quang</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23622332'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='35' fill='%23F5EFE4'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<header>
+  <span class="monogram">M & Q</span>
+  <div>
+    <h1>Quản lý khách mời</h1>
+    <p class="sub">Nhập tên người nhận để tạo đường link thiệp riêng cho từng người.</p>
+  </div>
+</header>
+
+<main>
+  <section class="panel">
+    <h2>Thêm người nhận</h2>
+    <form id="guest-form" autocomplete="off">
+      <label class="wide">Tên người nhận <span class="muted">(hiện sau "Kính mời:")</span>
+        <input id="names" name="names" required maxlength="80" placeholder="VD: Anh Minh & Chị Lan">
+      </label>
+      <label>Bên mời
+        <select name="side">
+          <option value="b">Nhà gái (tiệc 10:00)</option>
+          <option value="g">Nhà trai (lễ 16:30)</option>
+        </select>
+      </label>
+      <label>Lời mời
+        <select name="audience">
+          <option value="f">Bạn bè (thân mật)</option>
+          <option value="p">Khách của bố mẹ (trang trọng)</option>
+        </select>
+      </label>
+      <label class="wide">Ghi chú <span class="muted">(chỉ bạn thấy, không có trong link)</span>
+        <input name="note" maxlength="200" placeholder="VD: đồng nghiệp, gửi qua Zalo">
+      </label>
+      <div class="row wide">
+        <button class="primary" type="submit">Thêm & tạo link</button>
+        <label class="check"><input type="checkbox" id="bulk-toggle"> Thêm nhiều người (mỗi dòng một tên)</label>
+      </div>
+      <textarea id="bulk" class="wide" rows="6" hidden placeholder="Anh Minh & Chị Lan&#10;Gia đình Bác Hùng&#10;Chị Thảo"></textarea>
+    </form>
+    <p id="preview" class="preview" hidden></p>
+  </section>
+
+  <section class="panel">
+    <div class="list-head">
+      <h2>Danh sách <span id="count" class="muted"></span></h2>
+      <input id="search" type="search" placeholder="Tìm tên…">
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Đã gửi</th><th>Người nhận</th><th>Bên</th><th>Lời mời</th><th>Link</th><th></th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p id="empty" class="empty">Chưa có ai. Thêm người nhận ở trên.</p>
+    </div>
+    <div class="row tools">
+      <button type="button" id="export">Xuất CSV</button>
+      <label class="button">Nhập CSV<input type="file" id="import" accept=".csv,text/csv" hidden></label>
+      <button type="button" id="clear" class="danger">Xoá hết</button>
+    </div>
+    <p class="muted small">Danh sách chỉ lưu trong trình duyệt này. Hãy "Xuất CSV" để sao lưu hoặc chuyển sang máy khác.</p>
+  </section>
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/admin.js"></script>
+</body>
+</html>
