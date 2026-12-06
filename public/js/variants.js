@@ -30,13 +30,19 @@ if(invitationRecipient){
  document.querySelector('.intro .en').replaceChildren(...line('Dear'));
  document.querySelector('.intro').classList.add('has-recipient');
 }
-// ?x=anh / chị / em / anh chị … replaces "bạn" in "Trân trọng mời bạn…" and "Hẹn gặp bạn…" (friends wording only; text only, max 30 chars).
+// In "Trân trọng mời bạn … của chúng mình." and "Hẹn gặp bạn … của chúng mình." (friends wording only; text only, max 30 chars):
+//  ?x=anh / chị / em / anh chị … replaces "bạn";  ?w=chúng em / chúng con / tụi mình … replaces "chúng mình".
 const invitationPronoun=(new URLSearchParams(location.search).get('x')||'').trim().slice(0,30);
-if(invitationPronoun&&invitationAudience!=='p'){
- const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
- for(let node;(node=walker.nextNode());){
-  if(node.parentElement.closest('.vi')) node.nodeValue=node.nodeValue.replace(/(Trân trọng mời|Hẹn gặp) bạn/g,(_,verb)=>verb+' '+invitationPronoun);
- }
+const invitationSelf=(new URLSearchParams(location.search).get('w')||'').trim().slice(0,30);
+if((invitationPronoun||invitationSelf)&&invitationAudience!=='p'){
+ document.querySelectorAll('.vi').forEach(span=>{
+  if(!/^(Trân trọng mời|Hẹn gặp) bạn/.test(span.textContent)) return;
+  const walker=document.createTreeWalker(span,NodeFilter.SHOW_TEXT);
+  for(let node;(node=walker.nextNode());){
+   if(invitationPronoun) node.nodeValue=node.nodeValue.replace(/(Trân trọng mời|Hẹn gặp) bạn/,(_,verb)=>verb+' '+invitationPronoun);
+   if(invitationSelf) node.nodeValue=node.nodeValue.replace(/chúng mình/,()=>invitationSelf);
+  }
+ });
 }
 
 if(invitationVersion==='g'){
