@@ -36,7 +36,11 @@
           <option value="p">Khách của bố mẹ (trang trọng)</option>
         </select>
       </label>
-      <label class="wide">Ghi chú <span class="muted">(chỉ bạn thấy, không có trong link)</span>
+      <label>Xưng hô <span class="muted">(thay "bạn" trong "Trân trọng mời bạn…", "Hẹn gặp bạn…"; chỉ cho lời mời bạn bè)</span>
+        <input name="pronoun" maxlength="30" placeholder="bạn" list="pronouns">
+        <datalist id="pronouns"><option value="anh"><option value="chị"><option value="em"><option value="anh chị"><option value="cô chú"><option value="cả nhà"></datalist>
+      </label>
+      <label>Ghi chú <span class="muted">(chỉ bạn thấy)</span>
         <input name="note" maxlength="200" placeholder="VD: đồng nghiệp, gửi qua Zalo">
       </label>
       <div class="row wide">

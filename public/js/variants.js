@@ -30,6 +30,14 @@ if(invitationRecipient){
  document.querySelector('.intro .en').replaceChildren(...line('Dear'));
  document.querySelector('.intro').classList.add('has-recipient');
 }
+// ?x=anh / chị / em / anh chị … replaces "bạn" in "Trân trọng mời bạn…" and "Hẹn gặp bạn…" (friends wording only; text only, max 30 chars).
+const invitationPronoun=(new URLSearchParams(location.search).get('x')||'').trim().slice(0,30);
+if(invitationPronoun&&invitationAudience!=='p'){
+ const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ for(let node;(node=walker.nextNode());){
+  if(node.parentElement.closest('.vi')) node.nodeValue=node.nodeValue.replace(/(Trân trọng mời|Hẹn gặp) bạn/g,(_,verb)=>verb+' '+invitationPronoun);
+ }
+}
 
 if(invitationVersion==='g'){
  const groomTimes=['16:00','16:30','16:45','18:00'];

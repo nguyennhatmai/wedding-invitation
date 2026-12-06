@@ -20,6 +20,7 @@
     const url = new URL(inviteBase);
     url.searchParams.set('v', g.side);
     if (g.audience === 'p') url.searchParams.set('a', 'p');
+    else if (g.pronoun && g.pronoun !== 'bạn') url.searchParams.set('x', g.pronoun);
     url.searchParams.set('to', g.name);
     return url.href;
   }
@@ -63,7 +64,7 @@
       }));
       return el('tr', { className: g.sent ? 'sent' : '' },
         el('td', {}, sent),
-        el('td', { className: 'name' }, el('strong', { textContent: g.name }), g.note ? el('small', { textContent: g.note }) : ''),
+        el('td', { className: 'name' }, el('strong', { textContent: g.name }), g.pronoun && g.audience !== 'p' ? el('small', { textContent: 'Xưng hô: ' + g.pronoun }) : '', g.note ? el('small', { textContent: g.note }) : ''),
         el('td', { className: 'tags' }, el('span', { className: 'tag ' + g.side, textContent: SIDES[g.side] })),
         el('td', {}, AUDIENCES[g.audience]),
         el('td', { className: 'link' }, el('a', { href: link, target: '_blank', rel: 'noopener', textContent: link.replace(/^https?:\/\//, '') })),
@@ -77,10 +78,10 @@
 
   function markSent(g) { if (!g.sent) { g.sent = true; save(); render(); } }
 
-  function add(name, side, audience, note) {
+  function add(name, side, audience, note, pronoun = '') {
     name = name.trim().slice(0, 80);
     if (!name) return null;
-    const g = { id: crypto.randomUUID(), name, side, audience, note: note.trim().slice(0, 200), sent: false, created: new Date().toISOString() };
+    const g = { id: crypto.randomUUID(), name, side, audience, note: note.trim().slice(0, 200), pronoun: pronoun.trim().slice(0, 30), sent: false, created: new Date().toISOString() };
     guests.unshift(g); return g;
   }
 
@@ -89,21 +90,21 @@
     const name = (bulkToggle.checked ? bulk.value.split('\n').find(s => s.trim()) : data.get('names')) || '';
     const p = $('#preview');
     p.hidden = !name.trim();
-    if (!p.hidden) p.textContent = 'Xem trước: ' + linkFor({ name: name.trim().slice(0, 80), side: data.get('side'), audience: data.get('audience') });
+    if (!p.hidden) p.textContent = 'Xem trước: ' + linkFor({ name: name.trim().slice(0, 80), side: data.get('side'), audience: data.get('audience'), pronoun: (data.get('pronoun') || '').trim() });
   }
 
   form.addEventListener('input', updatePreview);
   form.addEventListener('submit', async e => {
     e.preventDefault();
     const data = new FormData(form);
-    const side = data.get('side'), audience = data.get('audience'), note = data.get('note') || '';
+    const side = data.get('side'), audience = data.get('audience'), note = data.get('note') || '', pronoun = data.get('pronoun') || '';
     const names = bulkToggle.checked ? bulk.value.split('\n') : [data.get('names')];
-    const added = names.map(n => add(n, side, audience, note)).filter(Boolean);
+    const added = names.map(n => add(n, side, audience, note, pronoun)).filter(Boolean);
     if (!added.length) return;
     save(); render();
     if (added.length === 1) { await copy(linkFor(added[0])); toast('Đã thêm và sao chép link'); }
     else toast('Đã thêm ' + added.length + ' người');
-    nameInput.value = ''; bulk.value = ''; form.elements.note.value = '';
+    nameInput.value = ''; bulk.value = ''; form.elements.note.value = ''; form.elements.pronoun.value = '';
     updatePreview(); (bulkToggle.checked ? bulk : nameInput).focus();
   });
 
@@ -122,8 +123,8 @@
     return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
   };
   $('#export').addEventListener('click', () => {
-    const header = ['Tên', 'Bên', 'Lời mời', 'Ghi chú', 'Đã gửi', 'Link', 'side', 'audience'];
-    const lines = [header, ...guests.map(g => [g.name, SIDES[g.side], AUDIENCES[g.audience], g.note, g.sent ? 'x' : '', linkFor(g), g.side, g.audience])]
+    const header = ['Tên', 'Bên', 'Lời mời', 'Ghi chú', 'Đã gửi', 'Link', 'side', 'audience', 'Xưng hô'];
+    const lines = [header, ...guests.map(g => [g.name, SIDES[g.side], AUDIENCES[g.audience], g.note, g.sent ? 'x' : '', linkFor(g), g.side, g.audience, g.pronoun || ''])]
       .map(r => r.map(csvCell).join(','));
     const blob = new Blob(['﻿' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
     const a = el('a', { href: URL.createObjectURL(blob), download: 'khach-moi-mai-quang.csv' });
@@ -161,7 +162,7 @@
       const name = (r[iName] || '').replace(/^'/, '');
       const side = r[col('side')] === 'g' || r[col('Bên')] === SIDES.g ? 'g' : 'b';
       const audience = r[col('audience')] === 'p' || r[col('Lời mời')] === AUDIENCES.p ? 'p' : 'f';
-      const g = add(name, side, audience, r[col('Ghi chú')] || '');
+      const g = add(name, side, audience, r[col('Ghi chú')] || '', r[col('Xưng hô')] || '');
       if (g) { g.sent = !!(r[col('Đã gửi')] || '').trim(); count++; }
     }
     save(); render(); toast('Đã nhập ' + count + ' người');
