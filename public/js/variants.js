@@ -1,11 +1,5 @@
 /* Copy and data per URL variant: ?v=b (bride, default) | ?v=g (groom), ?a=p (parents' formal wording). */
 const invitationVersion=document.documentElement.dataset.version;
-// ?to=Tên người nhận -> "Kính gửi: …" / "To: …" above the envelope (text only, max 80 chars).
-const invitationRecipient=(new URLSearchParams(location.search).get('to')||'').trim().slice(0,80);
-if(invitationRecipient){
- document.querySelector('#recipientName').textContent=invitationRecipient;
- document.querySelector('#recipient').hidden=false;
-}
 const invitationAudience=new URLSearchParams(location.search).get('a')==='p'?'p':'f';
 if(invitationAudience==='p'){
  document.querySelector('.invitation-panel .eyebrow .vi').textContent='HAI CON CHÚNG TÔI';
@@ -27,6 +21,14 @@ if(invitationAudience==='p'){
  };
  Object.entries(parentCopy).forEach(([selector,text])=>{document.querySelector(selector).textContent=text});
 
+}
+// ?to=Tên người nhận replaces the line above the envelope: "Kính mời <tên>" / "Dear <name>" (text only, max 80 chars).
+const invitationRecipient=(new URLSearchParams(location.search).get('to')||'').trim().slice(0,80);
+if(invitationRecipient){
+ const line=(label)=>{const name=document.createElement('span');name.className='recipient-name';name.textContent=invitationRecipient;return [label+' ',name]};
+ document.querySelector('.intro .vi').replaceChildren(...line(invitationAudience==='p'?'Trân trọng kính mời':'Kính mời'));
+ document.querySelector('.intro .en').replaceChildren(...line('Dear'));
+ document.querySelector('.intro').classList.add('has-recipient');
 }
 
 if(invitationVersion==='g'){

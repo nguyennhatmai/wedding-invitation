@@ -323,8 +323,6 @@ html[data-version=g] .action:hover{background:#874138}
 @media(max-width:360px){header{flex-wrap:wrap}.monogram{flex:1}.variants{order:3;width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.motion-section{opacity:1;transform:none;filter:none}.opened .cover{visibility:hidden;opacity:0}}
 
-/* Recipient line above the envelope (?to=…). Lives inside .intro, so it inherits its colour and hide rules. */
-.recipient{display:block;margin-top:10px;font-size:22px;font-style:italic;letter-spacing:.3px;line-height:1.25;text-transform:none;overflow-wrap:anywhere}
-.recipient[hidden]{display:none}
-.recipient-label{font-size:.62em;font-style:normal;letter-spacing:2px;margin-right:2px}
-@media(max-width:899px){.recipient{margin-top:6px;font-size:19px}}
+/* ?to=… : the line above the envelope reads "Kính mời <tên>" / "Dear <name>". Name in italic, no letter-spacing. */
+.intro .recipient-name{font-size:1.75em;font-style:italic;letter-spacing:.3px;text-transform:none;overflow-wrap:anywhere;vertical-align:-.08em}
+@media(max-width:899px){.intro .recipient-name{font-size:1.6em}}
