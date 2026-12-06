@@ -323,8 +323,29 @@ html[data-version=g] .action:hover{background:#874138}
 @media(max-width:360px){header{flex-wrap:wrap}.monogram{flex:1}.variants{order:3;width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.motion-section{opacity:1;transform:none;filter:none}.opened .cover{visibility:hidden;opacity:0}}
 
-/* ?to=… : the line above the envelope reads "Kính mời <tên>" / "Dear <name>"; the name uses the same type as the label. */
-.intro .recipient-name{overflow-wrap:anywhere}
+/* ?to=… : above the envelope, a small "KÍNH MỜI" label between hairlines, then the guest's name on its own line.
+   Same typeface for both; the name is larger, normal case, lightly spaced. */
+.intro.has-recipient{margin-top:4px;margin-bottom:14px;letter-spacing:0}
+.intro.has-recipient .en{font-style:normal;font-size:1em;margin:0;line-height:1.2}
+.intro .recipient-label{display:flex;align-items:center;justify-content:center;gap:14px;font-size:12px;letter-spacing:4px;text-transform:uppercase;opacity:.92}
+.intro .recipient-label:before,.intro .recipient-label:after{content:"";width:42px;height:1px;background:currentColor;opacity:.55}
+.intro .recipient-name{display:block;margin-top:6px;font-size:30px;letter-spacing:1px;line-height:1.15;overflow-wrap:anywhere}
+@media(max-width:899px){
+ .intro.has-recipient{margin:2px 14px 12px}
+ .intro .recipient-label{font-size:11px;letter-spacing:3px;gap:10px}
+ .intro .recipient-label:before,.intro .recipient-label:after{width:28px}
+ .intro .recipient-name{font-size:24px;margin-top:4px}
+}
+
+/* The two-line recipient block is ~30px taller than the plain intro: shrink the envelope by that much so the tap hint stays on screen. */
+@media(min-width:900px){
+ .intro.has-recipient+.stage .cover,.intro.has-recipient+.stage.opened .cover{width:min(100%,max(320px,calc((100svh - 180px)*1.728707)))}
+ .intro.has-recipient+.stage:not(.opened){min-height:min(calc((100vw - 48px)/1.728707),calc(1600px/1.728707),max(185px,calc(100svh - 180px)))}
+}
+@media(max-width:899px){
+ .intro.has-recipient+.stage .cover{width:min(100%,max(180px,calc((100svh - 190px)*.578467)))}
+ .intro.has-recipient+.stage.opened .cover{width:min(calc(100% - 24px),max(180px,calc((100svh - 190px)*.578467)))}
+}
 
 /* Groom version: gold line above the envelope, with a soft shadow so it reads on the coral background. */
-html[data-version=g] .intro,html[data-version=g] .intro .en{color:#F6D88F;text-shadow:0 1px 2px #7a3b2e59}
+html[data-version=g] .intro,html[data-version=g] .intro .en{color:#FBE2A4;text-shadow:0 1px 3px #6e2d2373}

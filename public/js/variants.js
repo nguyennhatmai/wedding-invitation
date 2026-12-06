@@ -25,7 +25,7 @@ if(invitationAudience==='p'){
 // ?to=Tên người nhận replaces the line above the envelope: "Kính mời <tên>" / "Dear <name>" (text only, max 80 chars).
 const invitationRecipient=(new URLSearchParams(location.search).get('to')||'').trim().slice(0,80);
 if(invitationRecipient){
- const line=(label)=>{const name=document.createElement('span');name.className='recipient-name';name.textContent=invitationRecipient;return [label+' ',name]};
+ const line=(label)=>{const tag=document.createElement('span');tag.className='recipient-label';tag.textContent=label;const name=document.createElement('span');name.className='recipient-name';name.textContent=invitationRecipient;return [tag,name]};
  document.querySelector('.intro .vi').replaceChildren(...line(invitationAudience==='p'?'Trân trọng kính mời':'Kính mời'));
  document.querySelector('.intro .en').replaceChildren(...line('Dear'));
  document.querySelector('.intro').classList.add('has-recipient');
