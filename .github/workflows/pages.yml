@@ -24,6 +24,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      # Cache-bust: css/… and js/… links get ?v=<commit>, so browsers fetch fresh files after each deploy.
+      - name: Version asset links
+        run: sed -i -E "s#((href|src)=\"(css|js)/[^\"?]+)\"#\1?v=${GITHUB_SHA::7}\"#g" public/*.html
       # One artifact name per attempt, so "Re-run jobs" doesn't find two "github-pages" artifacts.
       - uses: actions/upload-pages-artifact@v3
         with:
