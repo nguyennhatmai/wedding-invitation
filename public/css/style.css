@@ -323,6 +323,8 @@ html[data-version=g] .action:hover{background:#874138}
 @media(max-width:360px){header{flex-wrap:wrap}.monogram{flex:1}.variants{order:3;width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.motion-section{opacity:1;transform:none;filter:none}.opened .cover{visibility:hidden;opacity:0}}
 
-/* ?to=… : the line above the envelope reads "Kính mời <tên>" / "Dear <name>". Name in italic, no letter-spacing. */
-.intro .recipient-name{font-size:1.75em;font-style:italic;letter-spacing:.3px;text-transform:none;overflow-wrap:anywhere;vertical-align:-.08em}
-@media(max-width:899px){.intro .recipient-name{font-size:1.6em}}
+/* ?to=… : the line above the envelope reads "Kính mời <tên>" / "Dear <name>"; the name uses the same type as the label. */
+.intro .recipient-name{overflow-wrap:anywhere}
+
+/* Groom version: gold line above the envelope, with a soft shadow so it reads on the coral background. */
+html[data-version=g] .intro,html[data-version=g] .intro .en{color:#F6D88F;text-shadow:0 1px 2px #7a3b2e59}
