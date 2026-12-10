@@ -8,8 +8,6 @@ if(invitationAudience==='p'){
  '.invitation-panel .copy .vi':invitationVersion==='g'?'Trân trọng kính mời quý khách đến dự lễ thành hôn và chung vui cùng gia đình chúng tôi.':'Trân trọng kính mời quý khách đến dự tiệc và chung vui cùng gia đình chúng tôi.',
  '#about-title .vi':'Câu chuyện của hai con',
  '.about-section .section-subtitle .vi':'Mai & Quang · Những kỷ niệm đáng nhớ',
- '.story-copy p .vi':'Những kỷ niệm đáng nhớ và hành trình nên duyên của hai con chúng tôi.',
- '.story-copy .notice .vi':'Kính mời quý khách cùng chung vui với gia đình.',
  '.details > h2 .vi':'Kính mời quý khách đến chung vui',
  '.rsvp-section .copy .vi':'Kính mong quý khách xác nhận tham dự để gia đình được đón tiếp chu đáo.',
  'label[for="guest-name"] .vi':'Họ và tên quý khách',
@@ -111,3 +109,4 @@ ceremonyCalendar.href=ceremonyUrl.href;
 const ceremonyNote=document.querySelector('.actions + .notice');
 ceremonyNote.querySelector('.vi').textContent='Giờ Việt Nam (UTC+7).';
 ceremonyNote.querySelector('.en').textContent='Vietnam time (UTC+7).';
+
