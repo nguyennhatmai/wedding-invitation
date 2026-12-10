@@ -88,3 +88,18 @@ RSVPs: follow [rsvp-sheet/README.md](rsvp-sheet/README.md) once, then put the we
 `server/`, `db/`, `drizzle/` and `build.mjs` are the original ChatGPT Sites backend (Worker + D1).
 `npm run build` still bundles `public/` into `dist/server/`, but the Worker expects `application/json`
 at `/api/rsvp`, so it would need small changes to pair with the current `rsvp.js`.
+
+## Four-chapter story timeline
+
+The Our story section now has four clickable milestones. Each opens a native dialog with a photo gallery, captions and longer story text. Desktop uses four columns and a split gallery/story dialog; mobile uses a vertical timeline and a full-screen dialog.
+
+Edit `public/js/story-data.js` to replace the clearly labelled sample content:
+- Keep four events, each with a unique `id`.
+- Set `date`, `title` and `summary` in both `vi` and `en`. Summaries should be one or two sentences.
+- Put longer text in `paragraphs.vi` and `paragraphs.en`.
+- Each event needs at least one item in `photos`, with `src`, translated `alt`, and an optional translated `caption`. Paths are relative to `public/index.html`.
+
+Existing photos are reused as placeholders and do not document the sample event titles. Replace them with the actual milestone photos before sharing the finished story.
+
+Gallery controls support thumbnails, previous/next photos, Left/Right keys and horizontal touch swipes. Escape or the close button closes the dialog and restores focus and scroll position. Previous/next chapter controls stay within the four chapters. Theme colors follow the bride/groom palette; story text updates with the VI/EN toggle.
+
