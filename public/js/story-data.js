@@ -57,7 +57,7 @@ window.WEDDING_STORY = [
       "en": "Far from home"
     },
     "title": {
-      "vi": "Gặp lại nơi phương xa",
+      "vi": "Reunited far from home",
       "en": "Reunited far from home"
     },
     "summary": {
