@@ -68,12 +68,14 @@ window.WEDDING_STORY = [
     },
     "paragraphs": {
       "vi": [
-        "Nội dung mẫu — câu chuyện về lần gặp lại nơi phương xa của Mai và Quang sẽ được cập nhật tại đây.",
-        "Những kỷ niệm, lời kể và hình ảnh riêng của cột mốc này sẽ được bổ sung sau."
+        "Quang lên đường du học, bắt đầu một cuộc sống mới ở phương xa với nhiều háo hức xen lẫn nỗi nhớ nhà. Trong những ngày đầu xa xứ, Mai là người bạn Quang thường tìm đến để trò chuyện, tâm sự những điều nhỏ nhặt trong ngày. Những cuộc nói chuyện qua màn hình cứ thế nối dài tình bạn, khiến khoảng cách địa lý trở nên gần hơn.",
+        "Sau một năm đi làm, Mai quyết định trở lại con đường học tập. Lần này, Quang lại là người đồng hành cùng Mai qua hành trình chuẩn bị hồ sơ đầy phức tạp, từ những băn khoăn ban đầu đến từng giấy tờ, thủ tục khó nhằn. Hai người bạn từng cùng nhau vượt qua những môn học ở giảng đường giờ lại giúp nhau bước gần hơn tới những ước mơ mới.",
+        "Và rồi, sau nhiều năm, Mai và Quang một lần nữa gặp lại nhau ở phương xa. Ngày Mai đặt chân tới nơi bắt đầu chặng đường mới, Quang đã đi 200 cây số để đón cô. Giữa bao điều còn xa lạ, có một gương mặt thân quen chờ sẵn — người bạn năm nào, giờ lại ở bên trong một khởi đầu khác."
       ],
       "en": [
-        "Sample story — the memories behind this chapter will be added here.",
-        "More personal details and photographs will follow."
+        "Quang left to study abroad, beginning a new life far from home with a mix of excitement and homesickness. During those early days, Mai was the friend he turned to for conversation, sharing his thoughts and the little moments of everyday life. Their conversations across a screen kept their friendship close, even as they lived far apart.",
+        "After a year of working, Mai decided to return to her studies. This time, Quang was there to support her through the complicated application process, from her first uncertainties to the seemingly endless paperwork. The two friends who had once tackled difficult university courses together were now helping each other take the next steps towards their dreams.",
+        "And then, after years apart, Mai and Quang met again, far from home. On the day Mai arrived to begin her new chapter, Quang travelled 200 kilometres to welcome her. Amid so much that was unfamiliar, a familiar face was waiting — the friend from her university days, there beside her at another new beginning."
       ]
     },
     "photos": [
@@ -99,7 +101,8 @@ window.WEDDING_STORY = [
           "en": "Placeholder · replace with photos from this chapter"
         }
       }
-    ]
+    ],
+    "narration": "third-person"
   },
   {
     "id": "proposal",
