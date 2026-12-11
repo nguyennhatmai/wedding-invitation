@@ -73,7 +73,7 @@
 .story-dialog-date{text-align:center}
 #story-dialog-title{text-align:center;font-size:clamp(30px,4vw,44px);margin-bottom:32px}
 .story-spread{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,44px);align-items:center;padding-block:8px 30px}
-.story-spread+.story-spread{border-top:1px solid var(--line);padding-top:30px}
+.story-spread+.story-spread{padding-top:30px}
 .story-spread-reverse{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
 .story-spread-reverse .story-spread-photos{order:2}
 .story-editorial-figure{margin:0 0 16px}

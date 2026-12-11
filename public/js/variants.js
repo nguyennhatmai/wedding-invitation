@@ -62,18 +62,18 @@ if(invitationVersion==='g'){
  document.title='Quang & Mai — Wedding Invitation';
 
  document.querySelectorAll('.envelope-piece').forEach(piece=>{const seal=piece.classList.contains('piece-seal');piece.querySelector('source').srcset=seal?'assets/images/envelope-coral-desktop-qm.webp':'assets/images/envelope-coral-desktop.webp';piece.querySelector('img').src=seal?'assets/images/envelope-coral-mobile-qm.webp':'assets/images/envelope-coral-mobile.webp'});
- document.querySelector('#floral-lines feFlood').setAttribute('flood-color','#A45246');
+ document.querySelector('#floral-lines feFlood')?.setAttribute('flood-color','#A45246');
  const venue=document.querySelectorAll('.details-grid .detail')[1];
- venue.querySelector('p .vi').textContent='Thôn 7, Hoà Lạc, Hà Nội.';
- venue.querySelector('p .en').textContent='Thon 7, Hoa Lac, Ha Noi';
+ venue.querySelector('p .vi').textContent='Cổng số 4 Đại học Quốc gia, Đại lộ Thăng Long kéo dài, Thôn 7, Hòa Lạc, Hà Nội.';
+ venue.querySelector('p .en').textContent='Gate 4, Vietnam National University, extended Thang Long Boulevard, Thon 7, Hoa Lac, Ha Noi';
  venue.querySelector('.notice .vi').textContent='Nhà trai';
  venue.querySelector('.notice .en').textContent="Groom's house";
  const directions=document.querySelector('a[href^="https://maps.app.goo.gl/"]');
- directions.href='https://maps.app.goo.gl/fsA8MeUBWjs1dHZHA';
+ directions.href='https://maps.app.goo.gl/SJMbbuExxkKrRozDA';
  const calendar=document.querySelector('a[href*="calendar.google.com"]');
  const calendarUrl=new URL(calendar.href);
- calendarUrl.searchParams.set('location','Thon 7, Hoa Lac, Ha Noi');
- calendarUrl.searchParams.set('details','Giờ tổ chức sẽ được thông báo. Nhà trai: Thôn 7, Hoà Lạc, Hà Nội. / Ceremony time to be announced. Groom house: Thon 7, Hoa Lac, Ha Noi. https://maps.app.goo.gl/fsA8MeUBWjs1dHZHA');
+ calendarUrl.searchParams.set('location','Gate 4, Vietnam National University, extended Thang Long Boulevard, Thon 7, Hoa Lac, Ha Noi');
+ calendarUrl.searchParams.set('details','Giờ tổ chức sẽ được thông báo. Nhà trai: Cổng số 4 Đại học Quốc gia, Đại lộ Thăng Long kéo dài, Thôn 7, Hòa Lạc, Hà Nội. / Ceremony time to be announced. Groom house: Gate 4, Vietnam National University, extended Thang Long Boulevard, Thon 7, Hoa Lac, Ha Noi. https://maps.app.goo.gl/SJMbbuExxkKrRozDA');
  calendar.href=calendarUrl.href;
  document.querySelector('a[download]').href='calendar/wedding-groom.ics';
  const calendarNote=document.querySelector('.actions + .notice');
