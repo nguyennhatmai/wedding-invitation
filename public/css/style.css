@@ -353,3 +353,12 @@ html[data-version=g] .action:hover{background:#874138}
 
 /* Groom version: gold line above the envelope, with a soft shadow so it reads on the coral background. */
 html[data-version=g] .intro,html[data-version=g] .intro .en{color:#FBE2A4;text-shadow:0 1px 3px #6e2d2373}
+
+/* Circular reveal: a centered portrait with a separate floral border. */
+.card .frame{width:100%;aspect-ratio:1;position:relative;padding:20%;border:0;border-radius:50%;background:transparent;overflow:visible;color:#622332}
+html[data-version=g] .card .frame{color:#DF8878}
+.card .frame:before{display:none}
+.card .frame .portrait{width:100%;height:auto;aspect-ratio:1;max-height:none;margin:0;border:0;border-radius:50%;overflow:hidden}
+.card .frame .portrait>img{width:100%;height:100%;object-fit:cover;object-position:center 50%}
+.card .frame .floral-photo-frame{position:absolute;inset:0;left:0;top:0;width:100%;height:100%;max-width:none;transform:none;filter:none;mask-image:none;-webkit-mask-image:none;pointer-events:none}
+@media(min-width:900px){.opened .photo-panel,.photo-revealed .photo-panel{width:100%;max-width:clamp(260px,calc(100svh - 180px),460px)}}
