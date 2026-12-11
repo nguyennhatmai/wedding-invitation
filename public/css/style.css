@@ -355,7 +355,7 @@ html[data-version=g] .action:hover{background:#874138}
 html[data-version=g] .intro,html[data-version=g] .intro .en{color:#FBE2A4;text-shadow:0 1px 3px #6e2d2373}
 
 /* Circular reveal: a centered portrait with a separate floral border. */
-.card .frame{width:100%;aspect-ratio:1;position:relative;padding:20%;border:0;border-radius:50%;background:transparent;overflow:visible;color:#622332}
+.card .frame{width:100%;aspect-ratio:1;position:relative;padding:9%;border:0;border-radius:50%;background:transparent;overflow:visible;color:#622332}
 html[data-version=g] .card .frame{color:#DF8878}
 .card .frame:before{display:none}
 .card .frame .portrait{width:100%;height:auto;aspect-ratio:1;max-height:none;margin:0;border:0;border-radius:50%;overflow:hidden}
