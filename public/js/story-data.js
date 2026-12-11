@@ -3,6 +3,7 @@
 window.WEDDING_STORY = [
   {
     "id": "first-meeting",
+    "year": "2017",
     "date": {
       "vi": "Khởi đầu",
       "en": "The beginning"
@@ -52,13 +53,14 @@ window.WEDDING_STORY = [
   },
   {
     "id": "reunion",
+    "year": "2023",
     "date": {
       "vi": "Nơi phương xa",
       "en": "Far from home"
     },
     "title": {
-      "vi": "Reunited far from home",
-      "en": "Reunited far from home"
+      "vi": "Two dreams met each other",
+      "en": "Two dreams met each other"
     },
     "summary": {
       "vi": "Giữa một nơi xa lạ, chúng mình lại tìm thấy nhau. Khoảng cách với quê nhà bỗng gần hơn khi có người cùng sẻ chia.",
@@ -101,6 +103,7 @@ window.WEDDING_STORY = [
   },
   {
     "id": "proposal",
+    "year": "2025",
     "date": {
       "vi": "Lời cầu hôn",
       "en": "The proposal"
@@ -150,6 +153,7 @@ window.WEDDING_STORY = [
   },
   {
     "id": "forever",
+    "year": "2026",
     "date": {
       "vi": "Chương tiếp theo",
       "en": "Our next chapter"

@@ -56,3 +56,12 @@
  .story-event-controls{padding:18px 20px calc(18px + env(safe-area-inset-bottom))}
 }
 @media(prefers-reduced-motion:no-preference){.story-event:hover .story-thumb{transform:translateY(-3px)}.story-thumb{transition:transform .2s ease}}
+
+/* Years sit above the horizontal timeline, aligned with their milestone. */
+.story-year{display:block;font-size:20px;line-height:1.4;letter-spacing:1px;color:var(--ink);margin-bottom:8px;font-variant-numeric:tabular-nums}
+@media(min-width:900px){
+ .story-milestone{padding-top:60px}
+ .story-year{position:absolute;top:0;left:0;width:100%;text-align:center;margin:0}
+ .story-milestone:before{top:40px}
+ .story-milestone:after{top:37px}
+}

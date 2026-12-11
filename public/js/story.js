@@ -21,6 +21,8 @@
   };
   events.forEach((event, index) => {
     const item = make('li', 'story-milestone');
+    const year = make('time', 'story-year', event.year); year.setAttribute('datetime', event.year);
+    item.append(year);
     const button = make('button', 'story-event'); button.type = 'button';
     button.setAttribute('aria-haspopup', 'dialog'); button.setAttribute('aria-controls', 'story-dialog');
     const image = make('img', 'story-thumb');
