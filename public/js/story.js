@@ -69,7 +69,7 @@
     select('.story-chapter-count').textContent = copy(`Chương ${eventIndex + 1} / ${events.length}`, `Chapter ${eventIndex + 1} / ${events.length}`);
     const body = select('.story-long-copy'); body.replaceChildren();
     const paragraphs = event.paragraphs[language()] || event.paragraphs.vi;
-    paragraphs.forEach(p => body.append(make('p', '', personalized(p))));
+    paragraphs.forEach(p => body.append(make('p', '', event.narration === 'third-person' ? translated(p) : personalized(p))));
     select('.story-close').setAttribute('aria-label', copy('Đóng câu chuyện', 'Close story'));
     select('.story-event-prev').textContent = copy('Chương trước', 'Previous chapter');
     select('.story-event-next').textContent = copy('Chương tiếp', 'Next chapter');
