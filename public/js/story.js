@@ -69,7 +69,29 @@
     select('.story-chapter-count').textContent = copy(`Chương ${eventIndex + 1} / ${events.length}`, `Chapter ${eventIndex + 1} / ${events.length}`);
     const body = select('.story-long-copy'); body.replaceChildren();
     const paragraphs = event.paragraphs[language()] || event.paragraphs.vi;
-    paragraphs.forEach(p => body.append(make('p', '', event.narration === 'third-person' ? translated(p) : personalized(p))));
+    // Distribute every photo and paragraph into alternating editorial spreads.
+    const photos = event.photos || [];
+    const spreadCount = Math.max(1, Math.min(photos.length || 1, paragraphs.length || 1));
+    for (let i = 0; i < spreadCount; i++) {
+      const spread = make('section', 'story-spread' + (i % 2 ? ' story-spread-reverse' : ''));
+      const figures = make('div', 'story-spread-photos');
+      photos.slice(Math.floor(i * photos.length / spreadCount), Math.floor((i + 1) * photos.length / spreadCount)).forEach(photo => {
+        const figure = make('figure', 'story-editorial-figure');
+        const image = make('img', 'story-editorial-image');
+        image.src = photo.src; image.alt = translated(photo.alt); image.loading = 'lazy';
+        figure.append(image);
+        const caption = translated(photo.caption);
+        if (caption) figure.append(make('figcaption', 'story-editorial-caption', caption));
+        figures.append(figure);
+      });
+      const text = make('div', 'story-spread-text');
+      paragraphs.slice(Math.floor(i * paragraphs.length / spreadCount), Math.floor((i + 1) * paragraphs.length / spreadCount)).forEach(p => {
+        text.append(make('p', '', event.narration === 'third-person' ? translated(p) : personalized(p)));
+      });
+      if (figures.childElementCount) spread.append(figures);
+      spread.append(text); body.append(spread);
+    }
+    select('.story-gallery').hidden = true;
     select('.story-close').setAttribute('aria-label', copy('Đóng câu chuyện', 'Close story'));
     select('.story-event-prev').textContent = copy('Chương trước', 'Previous chapter');
     select('.story-event-next').textContent = copy('Chương tiếp', 'Next chapter');
@@ -108,7 +130,7 @@
   select('.story-event-prev').addEventListener('click', () => changeEvent(-1));
   select('.story-event-next').addEventListener('click', () => changeEvent(1));
   dialog.addEventListener('keydown', e => {
-    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {e.preventDefault(); changePhoto(photoIndex + (e.key === 'ArrowLeft' ? -1 : 1));}
+    if (!select('.story-gallery').hidden && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {e.preventDefault(); changePhoto(photoIndex + (e.key === 'ArrowLeft' ? -1 : 1));}
   });
   let touchStart = null;
   const gallery = select('.story-gallery-main');
