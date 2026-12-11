@@ -65,3 +65,26 @@
  .story-milestone:before{top:40px}
  .story-milestone:after{top:37px}
 }
+
+/* Editorial story: photographs sit beside the paragraphs they accompany. */
+.story-dialog-grid{display:block;padding:clamp(22px,4vw,48px)}
+.story-gallery[hidden]{display:none}
+.story-dialog-copy{max-width:900px;margin-inline:auto}
+.story-dialog-date{text-align:center}
+#story-dialog-title{text-align:center;font-size:clamp(30px,4vw,44px);margin-bottom:32px}
+.story-spread{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,44px);align-items:center;padding-block:8px 30px}
+.story-spread+.story-spread{border-top:1px solid var(--line);padding-top:30px}
+.story-spread-reverse{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+.story-spread-reverse .story-spread-photos{order:2}
+.story-editorial-figure{margin:0 0 16px}
+.story-editorial-image{display:block;width:100%;height:auto;max-height:440px;object-fit:contain}
+.story-editorial-caption{font-size:12px;line-height:1.6;margin-top:10px;color:var(--ink);opacity:.75}
+.story-long-copy p{font-size:17px;line-height:1.9;margin-bottom:18px}
+.story-spread-text p:last-child{margin-bottom:0}
+@media(max-width:699px){
+ .story-spread,.story-spread-reverse{grid-template-columns:1fr;gap:20px}
+ .story-spread-reverse .story-spread-photos{order:0}
+ .story-spread-photos{width:100%;max-width:380px;justify-self:center}
+ .story-editorial-image{max-height:55dvh}
+ .story-long-copy p{font-size:16px;line-height:1.85}
+}
