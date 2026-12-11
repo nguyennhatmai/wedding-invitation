@@ -38,9 +38,9 @@ function reveal(){
 }
 const floralCover=new Image();
 floralCover.addEventListener('load',()=>{if(initialized&&!revealed&&strokes===0)init(true)});
-floralCover.src=invitationVersion==='g'?'assets/images/reveal-coral-ivory.webp':'assets/images/reveal-burgundy-ivory.webp';
+if(invitationVersion!=='g')floralCover.src='assets/images/reveal-burgundy-ivory.webp';
 function init(force=false){
- if(!ctx||revealed||!stage.classList.contains('opened')||(initialized&&!force))return;
+ if(invitationVersion==='g'||!ctx||revealed||!stage.classList.contains('opened')||(initialized&&!force))return;
  const width=canvas.offsetWidth,height=canvas.offsetHeight;
  if(width<1||height<1)return;
  let saved;
@@ -51,10 +51,12 @@ function init(force=false){
  if(saved){ctx.drawImage(saved,0,0,saved.width,saved.height,0,0,width,height)}else{
   ctx.fillStyle=invitationVersion==='g'?'#FFF6EF':'#F5EFE4';ctx.fillRect(0,0,width,height);
   if(floralCover.naturalWidth)ctx.drawImage(floralCover,0,0,width,height);
-  ctx.fillStyle=invitationVersion==='g'?'#A45246eb':'#622332eb';
-  ctx.beginPath();ctx.ellipse(width/2,height/2,62,34,0,0,Math.PI*2);ctx.fill();
-  ctx.fillStyle=invitationVersion==='g'?'#FFF6EF':'#F5EFE4';ctx.font='40px WeddingAntique';ctx.textAlign='center';
-  ctx.fillText(invitationVersion==='g'?'Q & M':'M & Q',width/2,height/2+9);
+  // The bride cover already contains the ivory double-happiness character.
+  if(!floralCover.naturalWidth){
+   ctx.fillStyle='#622332';ctx.fillRect(0,0,width,height);
+   ctx.fillStyle='#F5EFE4';ctx.font=`${Math.round(width*.22)}px serif`;ctx.textAlign='center';
+   ctx.fillText('囍',width/2,height*.82);
+  }
  }
  initialized=true;
 }
@@ -68,7 +70,11 @@ function openInvitation(){
  init();requestAnimationFrame(()=>{if(current===session)init()});
  // This timeout also completes opening when CSS animation events do not fire.
  coverTimer=setTimeout(()=>{if(current===session)cover.hidden=true},reducedMotion()?0:2550);
- openTimer=setTimeout(()=>{if(current===session&&!revealed)document.querySelector('#reveal').focus({preventScroll:true})},reducedMotion()?0:2550);
+ openTimer=setTimeout(()=>{
+  if(current!==session||revealed)return;
+  if(invitationVersion==='g')reveal();
+  else document.querySelector('#reveal').focus({preventScroll:true});
+ },reducedMotion()?0:2550);
 }
 openButton.addEventListener('click',openInvitation);
 function point(e){const b=canvas.getBoundingClientRect();return{x:(e.clientX-b.left)*canvas.width/b.width/scale,y:(e.clientY-b.top)*canvas.height/b.height/scale}}
