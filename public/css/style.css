@@ -366,3 +366,6 @@ html[data-version=g] .card .frame{color:#DF8878}
 /* No outer wreath during the scratch step; groom opens straight to the photo. */
 body:not(.photo-revealed) .card .floral-photo-frame{visibility:hidden;opacity:0}
 html[data-version=g] #scratch,html[data-version=g] #swipeGuide,html[data-version=g] #scratchHint,html[data-version=g] #reveal{display:none!important}
+
+/* Enlarge the circular photo and its clean line frame together. */
+.card .frame{transform:scale(1.06);transform-origin:center;margin-block:12px 20px}
