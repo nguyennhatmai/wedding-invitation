@@ -175,12 +175,16 @@ window.WEDDING_STORY = [
     },
     "paragraphs": {
       "vi": [
-        "Nội dung mẫu — câu chuyện về hành trình về chung một nhà của Mai và Quang sẽ được cập nhật tại đây.",
-        "Những kỷ niệm, lời kể và hình ảnh riêng của cột mốc này sẽ được bổ sung sau."
+        "Buổi dạm ngõ của Mai và Quang diễn ra theo một cách thật đặc biệt: hai người ở Luxembourg, còn hai gia đình cùng chuẩn bị và thực hiện nghi lễ tại Việt Nam. Từ ba giờ sáng, Mai và Quang đã thức dậy sửa soạn để kịp có mặt trong ngày vui của mình. Cách đó hàng nghìn cây số, người thân cũng tất bật lo từng việc, thay hai con vun vén cho một khởi đầu đủ đầy và ấm áp.",
+        "Cô dâu, chú rể tham dự qua Microsoft Teams, được “chiếu” lên màn hình TV như trong một “buổi họp” — chỉ có điều, nội dung hôm ấy là chuyện trăm năm. Qua màn hình là những lời thưa gửi của hai gia đình, những nụ cười và ánh mắt hướng về hai người đang ở xa. Dù chưa thể ngồi cạnh bố mẹ, Mai và Quang vẫn cảm nhận được sự yêu thương và niềm vui của cả nhà trong từng khoảnh khắc.",
+        "Một tháng trước ngày cưới, Mai và Quang cùng trở về Việt Nam để chuẩn bị chu toàn cho ngày trọng đại. Sau những lần bàn bạc qua màn hình, giờ đây cả hai đã có thể cùng gia đình chăm chút từng việc, từ những chi tiết nhỏ trong buổi lễ đến việc đón tiếp người thân, bạn bè.",
+        "Và rồi, ngày 27 tháng 12, tức ngày 19 tháng 11 âm lịch, giữa những gương mặt thân thương và lời chúc phúc của gia đình, bạn bè, Mai và Quang sẽ nắm tay nhau bước vào một lời hẹn trọn đời. Từ cuộc gặp tình cờ năm ấy, qua những chuyến tàu và những mùa xa xứ, cuối cùng họ cũng tìm thấy nơi mình muốn trở về — là một mái nhà có người kia đợi cửa. Phía trước còn biết bao mùa chưa tới, nhưng từ đây, những giấc mơ sẽ được kể chung, và những ngày bình thường cũng hóa dịu dàng vì có nhau."
       ],
       "en": [
-        "Sample story — the memories behind this chapter will be added here.",
-        "More personal details and photographs will follow."
+        "Mai and Quang’s dạm ngõ, the traditional first meeting between their families to formally discuss marriage, took place in a rather special way. The couple were in Luxembourg, while their families prepared and held the ceremony in Vietnam. At three in the morning, Mai and Quang were already awake, getting ready to join their own celebration. Thousands of kilometres away, their loved ones were busy attending to every detail, helping the couple begin this new chapter with warmth and care.",
+        "The bride and groom joined through Microsoft Teams, their faces appearing on the television as though they were attending a “meeting” — except this time, the agenda was a lifetime together. Through the screen came the families’ formal greetings, their smiles, and their affectionate glances towards the two people so far away. Although Mai and Quang could not sit beside their parents, they felt the love and happiness of both families in every moment.",
+        "A month before the wedding, Mai and Quang returned to Vietnam to prepare for their special day. After so many conversations through a screen, they could finally be there with their families, taking care of everything together, from the little details of the ceremony to welcoming relatives and friends.",
+        "Then, on December 27, the nineteenth day of the eleventh lunar month, surrounded by familiar faces and the blessings of family and friends, Mai and Quang will take each other’s hands and make a promise for a lifetime. From that chance meeting years ago, through train journeys and seasons spent far from home, they have finally found the place they want to return to — a home where the other is waiting at the door. So many seasons still lie ahead, but from now on, their dreams will be shared, and even ordinary days will feel a little gentler because they have each other."
       ]
     },
     "photos": [
@@ -206,6 +210,7 @@ window.WEDDING_STORY = [
           "en": "Placeholder · replace with photos from this chapter"
         }
       }
-    ]
+    ],
+    "narration": "third-person"
   }
 ];
