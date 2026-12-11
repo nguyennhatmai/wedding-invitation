@@ -122,12 +122,14 @@ window.WEDDING_STORY = [
     },
     "paragraphs": {
       "vi": [
-        "Nội dung mẫu — câu chuyện về lời cầu hôn của Mai và Quang sẽ được cập nhật tại đây.",
-        "Những kỷ niệm, lời kể và hình ảnh riêng của cột mốc này sẽ được bổ sung sau."
+        "Sau khi hoàn thành chương trình thạc sĩ, Quang chuyển đến Luxembourg học tiến sĩ. Khoảng cách giữa hai người giờ chỉ còn ba giờ đi tàu, và những cuộc gặp cũng dần nhiều hơn. RE5 và RE11 trở thành hai chuyến tàu quen thuộc, nối những ngày mong chờ với những lần gặp gỡ, đưa Mai và Quang đến gần nhau hơn. Trong cuộc sống xa xứ, Quang trở thành người Mai có thể tìm đến để sẻ chia, kể cả những lúc lòng cô đầy ngổn ngang. Anh lắng nghe, kiên nhẫn cùng cô gỡ rối những suy nghĩ và ở bên khi cô cần. Từ hai người bạn thân thiết, Mai và Quang dần bước thêm một bước, trở thành người yêu.",
+        "Họ cùng nhau khám phá những đất nước mới, chia sẻ những niềm vui và cả những ngày không dễ dàng. Có những khác biệt, những lần bất đồng, nhưng qua từng cuộc trò chuyện và trải nghiệm, cả hai học được cách hiểu nhau hơn, nhường nhịn và yêu thương nhau nhiều hơn. Người bạn đồng hành trên những chuyến đi cũng dần trở thành người họ muốn có bên cạnh trong cuộc sống.",
+        "Và rồi, tại Florence, câu chuyện ấy đi đến một lời hẹn mới. Những giọt nước mắt đã rơi khi Quang ngỏ lời, anh ôm Mai vào lòng, và cô đã nói “đồng ý”. Sau những năm tháng từ bạn bè đến người yêu, họ chọn cùng nhau bước tiếp — lần này, với lời hẹn gắn bó trọn đời."
       ],
       "en": [
-        "Sample story — the memories behind this chapter will be added here.",
-        "More personal details and photographs will follow."
+        "After completing his master’s degree, Quang moved to Luxembourg to pursue a PhD. Now only three hours apart by train, they began to see each other more often. The RE5 and RE11 became familiar routes, turning days of anticipation into reunions and bringing Mai and Quang closer together. As they navigated life far from home, Quang became someone Mai could turn to, even when her thoughts and feelings felt overwhelming. He listened, patiently helped her untangle her worries, and stayed by her side when she needed him. Gradually, their close friendship grew into love.",
+        "Together, they explored new countries, sharing joyful moments as well as difficult days. There were differences and disagreements, but through each conversation and experience, they learned to understand one another better, make room for their differences, and love each other more deeply. The person beside them on their travels slowly became the person they wanted beside them in life.",
+        "Then, in Florence, their story reached another turning point. Tears fell as Quang asked the question, he held Mai in his arms, and she said yes. After years of growing from friends into partners, they chose to keep walking forward together — this time, with a promise to share a lifetime."
       ]
     },
     "photos": [
@@ -153,7 +155,8 @@ window.WEDDING_STORY = [
           "en": "Placeholder · replace with photos from this chapter"
         }
       }
-    ]
+    ],
+    "narration": "third-person"
   },
   {
     "id": "forever",
