@@ -22,8 +22,8 @@ window.WEDDING_STORY = [
         "Từ những lần chạm mặt ấy, chúng mình trở thành bạn bè, cùng đi qua những môn học khó nhằn, những giờ thực hành dài và biết bao kỷ niệm thời sinh viên. Khi ấy, chẳng ai biết rằng người bạn ngồi cùng lớp sẽ có ngày trở thành người cùng mình đi tiếp những chặng đường sau này."
       ],
       "en": [
-        "Sample story — the memories behind this chapter will be added here.",
-        "More personal details and photographs will follow."
+        "We first met in an English class, when an unexpected “guest” dropped in to join the lesson. What seemed like a chance encounter led to another meeting in our Alice programming class, where we discovered we were both studying Computer Science.",
+        "From those encounters, a friendship grew. Together, we navigated challenging courses, long practical sessions, and countless memories of university life. Back then, neither of us knew that the friend sitting in the same classroom would one day become the person we would share the rest of our journey with."
       ]
     },
     "photos": [
