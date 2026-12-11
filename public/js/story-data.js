@@ -3,6 +3,7 @@
 window.WEDDING_STORY = [
   {
     "id": "first-meeting",
+    "year": "2017",
     "date": {
       "vi": "Khởi đầu",
       "en": "The beginning"
@@ -52,6 +53,7 @@ window.WEDDING_STORY = [
   },
   {
     "id": "reunion",
+    "year": "2022",
     "date": {
       "vi": "Nơi phương xa",
       "en": "Far from home"
@@ -101,6 +103,7 @@ window.WEDDING_STORY = [
   },
   {
     "id": "proposal",
+    "year": "2025",
     "date": {
       "vi": "Lời cầu hôn",
       "en": "The proposal"
@@ -150,6 +153,7 @@ window.WEDDING_STORY = [
   },
   {
     "id": "forever",
+    "year": "2026",
     "date": {
       "vi": "Chương tiếp theo",
       "en": "Our next chapter"
