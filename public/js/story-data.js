@@ -3,6 +3,7 @@
 window.WEDDING_STORY = [
   {
     "id": "first-meeting",
+    "cover": "assets/images/story-couple.jpg",
     "narration": "third-person",
     "year": "2017",
     "date": {
@@ -55,6 +56,7 @@ window.WEDDING_STORY = [
   },
   {
     "id": "reunion",
+    "cover": "assets/images/reveal-couple.jpg",
     "year": "2023",
     "date": {
       "vi": "Nơi phương xa",
@@ -108,6 +110,7 @@ window.WEDDING_STORY = [
   },
   {
     "id": "proposal",
+    "cover": "assets/images/story-couple.jpg",
     "year": "2025",
     "date": {
       "vi": "Lời cầu hôn",
@@ -161,6 +164,7 @@ window.WEDDING_STORY = [
   },
   {
     "id": "forever",
+    "cover": "assets/images/reveal-couple.jpg",
     "year": "2026",
     "date": {
       "vi": "Chương tiếp theo",
