@@ -3,6 +3,7 @@ const invitationVersion=document.documentElement.dataset.version;
 const invitationAudience=new URLSearchParams(location.search).get('a')==='p'?'p':'f';
 const requestedReceptionTime=new URLSearchParams(location.search).get('receptionTime');
 const receptionTime=/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(requestedReceptionTime)?requestedReceptionTime:'';
+const displayedEventHour=receptionTime||(invitationVersion==='g'?'16:30':'10:00');
 if(invitationAudience==='p'){
  document.querySelector('.invitation-panel .eyebrow .vi').textContent='HAI CON CHÚNG TÔI';
  const parentCopy={
@@ -49,7 +50,7 @@ if(invitationPronoun||invitationSelf){
 
 
 if(invitationVersion==='g'){
- const groomTimes=['16:00','16:30',receptionTime||'16:45','18:00'];
+ const groomTimes=['16:00','16:30',displayedEventHour,'18:00'];
  const groomLabels=['Đón khách','Lễ thành hôn','Tiệc cưới','Kết thúc'];
  const groomEnglish=['Guest arrival','Wedding ceremony','Wedding reception','Farewell'];
  document.querySelectorAll('.wedding-timeline li').forEach((item,i)=>{item.querySelector('h3 .vi').textContent=groomLabels[i];item.querySelector('h3 .en').textContent=groomEnglish[i]});
@@ -84,17 +85,15 @@ if(invitationVersion==='g'){
 
 }
 if(invitationVersion!=='g'){
- if(receptionTime){
-  document.querySelectorAll('.wedding-timeline .bride-reception-time span').forEach(label=>label.textContent=receptionTime);
- }
+ document.querySelectorAll('.wedding-timeline .bride-reception-time span').forEach(label=>label.textContent=displayedEventHour);
  document.querySelector('#timeline-title .vi').textContent='Lịch trình tiệc nhà gái';
  document.querySelector('.timeline-section .section-subtitle .vi').textContent='Cùng chung vui với gia đình nhà gái';
  document.querySelector('.timeline-section .section-subtitle .en').textContent='Celebrate with the bride’s family';
 }
 const ceremonyHour=invitationVersion==='g'?'16:30':'10:00';
 document.querySelectorAll('.invitation-panel .notice, .details-grid .detail:first-child .notice').forEach(note=>{
- note.classList.add('event-time');note.querySelector('.vi').textContent=ceremonyHour;
- note.querySelector('.en').textContent=ceremonyHour;
+ note.classList.add('event-time');note.querySelector('.vi').textContent=displayedEventHour;
+ note.querySelector('.en').textContent=displayedEventHour;
 });
 const ceremonyCalendar=document.querySelector('a[href*="calendar.google.com"]');
 const ceremonyUrl=new URL(ceremonyCalendar.href);
