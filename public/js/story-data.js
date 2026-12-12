@@ -3,7 +3,7 @@
 window.WEDDING_STORY = [
   {
     "id": "first-meeting",
-    "cover": "assets/images/reveal-couple.PNG",
+    "cover": "assets/images/reveal-couple-thumb.webp",
     "narration": "third-person",
     "year": "2017",
     "date": {
@@ -40,7 +40,7 @@ window.WEDDING_STORY = [
         }
       },
       {
-        "src": "assets/images/chapter1-lunggiun-v2.jpg",
+        "src": "assets/images/chapter1-lunggiun-v2-optimized.webp",
         "width": 450,
         "alt": {
           "vi": "Ảnh có sẵn của Mai và Quang, dùng minh họa",
@@ -51,7 +51,7 @@ window.WEDDING_STORY = [
   },
   {
     "id": "reunion",
-    "cover": "assets/images/reveal-couple.PNG",
+    "cover": "assets/images/reveal-couple-thumb.webp",
     "year": "2023",
     "date": {
       "vi": "Nơi phương xa",
@@ -79,7 +79,7 @@ window.WEDDING_STORY = [
     },
     "photos": [
       {
-        "src": "assets/images/chapter2-toward-dream.JPEG",
+        "src": "assets/images/chapter2-toward-dream-optimized.webp",
         "width": 450,
         "alt": {
           "vi": "Ảnh đôi có sẵn, dùng minh họa cho cột mốc bên nhau",
@@ -87,7 +87,7 @@ window.WEDDING_STORY = [
         }
       },
       {
-        "src": "assets/images/chapter2-dreamcomestrue.JPEG",
+        "src": "assets/images/chapter2-dreamcomestrue-optimized.webp",
         "width": 260,
         "alt": {
           "vi": "Ảnh có sẵn của Mai và Quang, dùng minh họa",
@@ -99,7 +99,7 @@ window.WEDDING_STORY = [
   },
   {
     "id": "proposal",
-    "cover": "assets/images/reveal-couple.PNG",
+    "cover": "assets/images/reveal-couple-thumb.webp",
     "year": "2025",
     "date": {
       "vi": "Lời cầu hôn",
@@ -127,7 +127,7 @@ window.WEDDING_STORY = [
     },
     "photos": [
       {
-        "src": "assets/images/chapter2-dreamcomestrue.JPEG",
+        "src": "assets/images/chapter2-dreamcomestrue-optimized.webp",
         "width": 260,
         "alt": {
           "vi": "Ảnh đôi minh họa cho hành trình đồng hành",
@@ -135,7 +135,7 @@ window.WEDDING_STORY = [
         }
       },
       {
-        "src": "assets/images/story-couple.jpg",
+        "src": "assets/images/story-couple-optimized.webp",
         "width": 450,
         "alt": {
           "vi": "Mai và Quang trong ảnh đôi có sẵn",
@@ -143,7 +143,7 @@ window.WEDDING_STORY = [
         }
       },
       {
-        "src": "assets/images/story-couple.jpg",
+        "src": "assets/images/story-couple-optimized.webp",
         "width": 450,
         "alt": {
           "vi": "Mai và Quang trong ảnh đôi có sẵn",
@@ -155,7 +155,7 @@ window.WEDDING_STORY = [
   },
   {
     "id": "forever",
-    "cover": "assets/images/reveal-couple.PNG",
+    "cover": "assets/images/reveal-couple-thumb.webp",
     "year": "2026",
     "date": {
       "vi": "Một ngày trăm họ, một đời đôi ta",
@@ -185,7 +185,7 @@ window.WEDDING_STORY = [
     },
     "photos": [
       {
-        "src": "assets/images/chapter2-dreamcomestrue.JPEG",
+        "src": "assets/images/chapter2-dreamcomestrue-optimized.webp",
         "width": 260,
         "alt": {
           "vi": "Ảnh đôi minh họa cho hành trình đồng hành",
@@ -193,7 +193,7 @@ window.WEDDING_STORY = [
         }
       },
       {
-        "src": "assets/images/chapter2-dreamcomestrue.JPEG",
+        "src": "assets/images/chapter2-dreamcomestrue-optimized.webp",
         "width": 260,
         "alt": {
           "vi": "Ảnh đôi minh họa cho hành trình đồng hành",
