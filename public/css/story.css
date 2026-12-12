@@ -88,3 +88,6 @@
  .story-editorial-image{max-height:55dvh}
  .story-long-copy p{font-size:16px;line-height:1.85}
 }
+
+/* Per-photo pixel widths remain contained by the responsive photo column. */
+.story-editorial-image{max-width:100%;margin-inline:auto}

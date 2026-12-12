@@ -78,6 +78,9 @@
       photos.slice(Math.floor(i * photos.length / spreadCount), Math.floor((i + 1) * photos.length / spreadCount)).forEach(photo => {
         const figure = make('figure', 'story-editorial-figure');
         const image = make('img', 'story-editorial-image');
+        if (typeof photo.width === 'number' && Number.isFinite(photo.width) && photo.width > 0) {
+          image.style.width = `${photo.width}px`;
+        }
         image.src = photo.src; image.alt = translated(photo.alt); image.loading = 'lazy';
         figure.append(image);
         const caption = translated(photo.caption);
