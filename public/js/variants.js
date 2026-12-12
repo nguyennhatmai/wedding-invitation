@@ -84,13 +84,9 @@ if(invitationVersion==='g'){
 
 }
 if(invitationVersion!=='g'){
- const brideTimes=['09:30',receptionTime||'10:00','10:15','12:00'];
- const brideLabels=['Đón khách','Khai tiệc','Chung vui','Kết thúc'];
- const brideEnglish=['Guest arrival','Reception begins','Celebrate together','Farewell'];
- document.querySelectorAll('.wedding-timeline li').forEach((item,i)=>{
- item.querySelectorAll('.timeline-time .vi,.timeline-time .en').forEach(label=>label.textContent=brideTimes[i]);
- item.querySelector('h3 .vi').textContent=brideLabels[i];item.querySelector('h3 .en').textContent=brideEnglish[i];
- });
+ if(receptionTime){
+  document.querySelectorAll('.wedding-timeline .bride-reception-time span').forEach(label=>label.textContent=receptionTime);
+ }
  document.querySelector('#timeline-title .vi').textContent='Lịch trình tiệc nhà gái';
  document.querySelector('.timeline-section .section-subtitle .vi').textContent='Cùng chung vui với gia đình nhà gái';
  document.querySelector('.timeline-section .section-subtitle .en').textContent='Celebrate with the bride’s family';
