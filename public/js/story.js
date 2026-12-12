@@ -42,7 +42,6 @@
       card.summary.textContent = personalized(event.summary);
       card.hint.textContent = copy('Xem câu chuyện & ảnh', 'Read story & view photos');
     });
-    document.querySelector('#story-placeholder-note').textContent = copy('Bốn chương mẫu · câu chuyện và ảnh sẽ được cập nhật.', 'Four sample chapters · stories and photos to be updated.');
   }
   function renderPhoto() {
     const photos = events[eventIndex].photos;
