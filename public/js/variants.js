@@ -1,6 +1,8 @@
 /* Copy and data per URL variant: ?v=b (bride, default) | ?v=g (groom), ?a=p (parents' formal wording). */
 const invitationVersion=document.documentElement.dataset.version;
 const invitationAudience=new URLSearchParams(location.search).get('a')==='p'?'p':'f';
+const requestedReceptionTime=new URLSearchParams(location.search).get('receptionTime');
+const receptionTime=/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(requestedReceptionTime)?requestedReceptionTime:'';
 if(invitationAudience==='p'){
  document.querySelector('.invitation-panel .eyebrow .vi').textContent='HAI CON CHÚNG TÔI';
  const parentCopy={
@@ -47,7 +49,7 @@ if(invitationPronoun||invitationSelf){
 
 
 if(invitationVersion==='g'){
- const groomTimes=['16:00','16:30','16:45','18:00'];
+ const groomTimes=['16:00','16:30',receptionTime||'16:45','18:00'];
  const groomLabels=['Đón khách','Lễ thành hôn','Tiệc cưới','Kết thúc'];
  const groomEnglish=['Guest arrival','Wedding ceremony','Wedding reception','Farewell'];
  document.querySelectorAll('.wedding-timeline li').forEach((item,i)=>{item.querySelector('h3 .vi').textContent=groomLabels[i];item.querySelector('h3 .en').textContent=groomEnglish[i]});
@@ -82,7 +84,7 @@ if(invitationVersion==='g'){
 
 }
 if(invitationVersion!=='g'){
- const brideTimes=['09:30','10:00','10:15','12:00'];
+ const brideTimes=['09:30',receptionTime||'10:00','10:15','12:00'];
  const brideLabels=['Đón khách','Khai tiệc','Chung vui','Kết thúc'];
  const brideEnglish=['Guest arrival','Reception begins','Celebrate together','Farewell'];
  document.querySelectorAll('.wedding-timeline li').forEach((item,i)=>{
