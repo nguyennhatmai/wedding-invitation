@@ -369,3 +369,9 @@ html[data-version=g] #scratch,html[data-version=g] #swipeGuide,html[data-version
 
 /* Enlarge the circular photo and its clean line frame together. */
 .card .frame{transform:scale(1.06);transform-origin:center;margin-block:12px 20px}
+
+
+/* RSVP message field follows both invitation palettes. */
+#guest-message{display:block;width:100%;box-sizing:border-box;padding:12px;border:1px solid var(--line);border-radius:2px;background:var(--paper);color:var(--ink);font:inherit;resize:vertical}
+#party-size-field[hidden]{display:none}
+#rsvp-status{min-height:1.6em}
