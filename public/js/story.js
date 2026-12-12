@@ -26,7 +26,7 @@
     const button = make('button', 'story-event'); button.type = 'button';
     button.setAttribute('aria-haspopup', 'dialog'); button.setAttribute('aria-controls', 'story-dialog');
     const image = make('img', 'story-thumb');
-    image.src = event.photos[0].src; image.alt = ''; image.loading = 'lazy'; image.width = 120; image.height = 120;
+    image.src = event.cover || event.photos[0].src; image.alt = ''; image.loading = 'lazy'; image.width = 120; image.height = 120;
     const content = make('span', 'story-event-copy');
     const date = make('span', 'story-date'), title = make('span', 'story-title');
     const summary = make('span', 'story-summary'), hint = make('span', 'story-open-label');
