@@ -3,7 +3,7 @@
 window.WEDDING_STORY = [
   {
     "id": "first-meeting",
-    "cover": "assets/images/story-couple.jpg",
+    "cover": "assets/images/reveal-couple.PNG",
     "narration": "third-person",
     "year": "2017",
     "date": {
@@ -21,25 +21,27 @@ window.WEDDING_STORY = [
     "paragraphs": {
       "vi": [
         "Mai và Quang gặp nhau lần đầu trong một lớp tiếng Anh, khi buổi học đang diễn ra thì có một “vị khách” ghé vào học ké. Đó là một cuộc gặp bình thường giữa những ngày đầu đại học, chẳng ai ngờ người vừa xuất hiện sẽ có ngày trở thành một phần đặc biệt trong cuộc đời người kia. Tưởng chỉ tình cờ gặp một lần rồi thôi, vậy mà sau đó cả hai lại học chung lớp lập trình Alice, rồi mới phát hiện mình cùng theo ngành Khoa học máy tính. Từ một gương mặt thoáng quen trong lớp tiếng Anh, người kia dần trở thành một người bạn thường gặp giữa giảng đường. Những lần chạm mặt nối tiếp nhau, những câu chuyện cũng có thêm lý do để bắt đầu. Giữa bao điều mới mẻ của quãng đời sinh viên, tình bạn ấy cứ tự nhiên lớn lên, khi cả hai còn chưa biết phía trước sẽ có bao nhiêu chặng đường chung.",
-        "Từ những cuộc gặp tình cờ ấy, Mai và Quang cùng đi qua những môn học khó nhằn, những giờ thực hành dài và biết bao kỷ niệm thời sinh viên. Những bài tập, những lần cùng tìm lời giải và những câu chuyện bên lề giờ học dần trở thành một phần ký ức chung của hai người. Khi ấy, họ ở bên nhau dưới tư cách bạn bè, cùng học hỏi và trưởng thành giữa những tháng năm đại học. Chẳng ai biết rằng nhiều năm sau, khi giảng đường đã trở thành kỷ niệm và mỗi người đã đi qua những ngã rẽ riêng, người bạn năm nào vẫn sẽ ở đó — để cùng nhau viết tiếp một câu chuyện khác."
+        "Từ những cuộc gặp tình cờ ấy, Mai và Quang cùng đi qua những môn học khó nhằn, những giờ thực hành dài và biết bao kỷ niệm thời sinh viên. Những bài tập, những lần cùng tìm lời giải và những câu chuyện bên lề giờ học dần trở thành một phần ký ức chung của hai người. Khi ấy, chẳng ai biết rằng người bạn ngồi cùng lớp sẽ có ngày trở thành người cùng mình đi tiếp những chặng đường sau này."
+        // "Từ những lần chạm mặt ấy, Mai và Quang trở thành bạn bè, cùng đi qua những môn học khó nhằn, những giờ thực hành dài và biết bao kỷ niệm thời sinh viên. Khi ấy, chẳng ai biết rằng người bạn ngồi cùng lớp sẽ có ngày trở thành người cùng mình đi tiếp những chặng đường sau này."
       ],
       "en": [
         "Mai and Quang first met in an English class, when an unexpected “guest” dropped in to join the lesson. It was an ordinary encounter in those early days of university, with neither imagining that the person who had just appeared would one day become such a special part of the other’s life. What seemed like a one-off meeting led to another in their Alice programming class, where they discovered they were both studying Computer Science. A vaguely familiar face from English class gradually became a friend they would often see around campus. Each encounter gave them another reason to talk, and amid all the new experiences of university life, their friendship grew naturally. Neither knew how many paths they would eventually walk together.",
-        "From those chance encounters, Mai and Quang went on to share challenging courses, long practical sessions, and countless memories of student life. Assignments, attempts to work through difficult problems, and conversations between classes slowly became part of their shared history. Back then, they were simply friends, learning and growing alongside each other throughout their university years. Neither knew that years later, after those classrooms had become memories and life had taken them down separate paths, that same friend would still be there — ready to write a different kind of story together."
+        // "From those chance encounters, Mai and Quang went on to share challenging courses, long practical sessions, and countless memories of student life. Assignments, attempts to work through difficult problems, and conversations between classes slowly became part of their shared history. Back then, they were simply friends, learning and growing alongside each other throughout their university years. Neither knew that years later, after those classrooms had become memories and life had taken them down separate paths, that same friend would still be there — ready to write a different kind of story together."
+        "From those chance encounters, Mai and Quang went on to share challenging courses, long practical sessions, and countless memories of university life. Assignments, working through problems together, and conversations between classes gradually became part of their shared history. Back then, neither knew that the friend sitting in the same classroom would one day become the person they would share the rest of their journey with."
       ]
     },
     "photos": [
       {
         "src": "assets/images/chapter-1-quang-v2.webp",
-        "width": 250,
+        "width": 260,
         "alt": {
           "vi": "Quang mặc áo sơ mi sọc, cầm áo khoác bên cột đá",
           "en": "Quang in a striped shirt, holding a jacket beside a stone column"
         }
       },
       {
-        "src": "assets/images/story-couple.jpg",
-        "width": 310,
+        "src": "assets/images/chapter1-lunggiun-v2.jpg",
+        "width": 450,
         "alt": {
           "vi": "Ảnh có sẵn của Mai và Quang, dùng minh họa",
           "en": "Existing photo of Mai and Quang, used as a placeholder"
@@ -49,7 +51,7 @@ window.WEDDING_STORY = [
   },
   {
     "id": "reunion",
-    "cover": "assets/images/reveal-couple.jpg",
+    "cover": "assets/images/reveal-couple.PNG",
     "year": "2023",
     "date": {
       "vi": "Nơi phương xa",
@@ -77,25 +79,19 @@ window.WEDDING_STORY = [
     },
     "photos": [
       {
-        "src": "assets/images/reveal-couple.jpg",
+        "src": "assets/images/chapter2-toward-dream.JPEG",
+        "width": 450,
         "alt": {
           "vi": "Ảnh đôi có sẵn, dùng minh họa cho cột mốc bên nhau",
           "en": "Existing couple photo used as a relationship milestone placeholder"
-        },
-        "caption": {
-          "vi": "Ảnh minh họa · thay bằng ảnh lần gặp lại nơi phương xa",
-          "en": "Placeholder · replace with photos from this chapter"
         }
       },
       {
-        "src": "assets/images/story-couple.jpg",
+        "src": "assets/images/chapter2-dreamcomestrue.JPEG",
+        "width": 260,
         "alt": {
           "vi": "Ảnh có sẵn của Mai và Quang, dùng minh họa",
           "en": "Existing photo of Mai and Quang, used as a placeholder"
-        },
-        "caption": {
-          "vi": "Ảnh minh họa · thay bằng ảnh lần gặp lại nơi phương xa",
-          "en": "Placeholder · replace with photos from this chapter"
         }
       }
     ],
@@ -103,7 +99,7 @@ window.WEDDING_STORY = [
   },
   {
     "id": "proposal",
-    "cover": "assets/images/story-couple.jpg",
+    "cover": "assets/images/reveal-couple.PNG",
     "year": "2025",
     "date": {
       "vi": "Lời cầu hôn",
@@ -119,7 +115,7 @@ window.WEDDING_STORY = [
     },
     "paragraphs": {
       "vi": [
-        "Sau khi hoàn thành chương trình thạc sĩ, Quang chuyển đến Luxembourg học tiến sĩ. Khoảng cách giữa hai người giờ chỉ còn ba giờ đi tàu, và những cuộc gặp cũng dần nhiều hơn. RE5 và RE11 trở thành hai chuyến tàu quen thuộc, nối những ngày mong chờ với những lần gặp gỡ, đưa Mai và Quang đến gần nhau hơn. Trong cuộc sống xa xứ, Quang trở thành người Mai có thể tìm đến để sẻ chia, kể cả những lúc lòng cô đầy ngổn ngang. Anh lắng nghe, kiên nhẫn cùng cô gỡ rối những suy nghĩ và ở bên khi cô cần. Từ hai người bạn thân thiết, Mai và Quang dần bước thêm một bước, trở thành người yêu.",
+        "Sau khi hoàn thành chương trình thạc sĩ, Quang chuyển đến Luxembourg học tiến sĩ. Khoảng cách giữa hai người giờ chỉ còn ba giờ đi tàu, và những cuộc gặp cũng dần nhiều hơn. RE5 và RE11 trở thành hai chuyến tàu quen thuộc, nối những ngày mong chờ với những lần gặp gỡ, đưa Mai và Quang đến gần nhau hơn. Những lời hỏi “tàu nay muộn không?” và niềm vui tìm thấy nhau giữa sân ga dần trở thành một phần thân thuộc trong cuộc sống. Giữa những bộn bề nơi xa xứ, Quang là người Mai có thể tìm đến để sẻ chia, kể cả khi lòng đầy ngổn ngang. Anh kiên nhẫn lắng nghe, cùng cô gỡ rối những suy nghĩ và ở bên khi cô cần. Qua từng cuộc trò chuyện và những ngày bình thường được ở cạnh nhau, tình bạn ấy dần mang một ý nghĩa khác. Họ bắt đầu mong những chuyến tàu đến sớm hơn, những lần gặp kéo dài thêm một chút, và nhận ra người bạn năm nào đã trở thành người mình thương.",
         "Họ cùng nhau khám phá những đất nước mới, chia sẻ những niềm vui và cả những ngày không dễ dàng. Có những khác biệt, những lần bất đồng, nhưng qua từng cuộc trò chuyện và trải nghiệm, cả hai học được cách hiểu nhau hơn, nhường nhịn và yêu thương nhau nhiều hơn. Người bạn đồng hành trên những chuyến đi cũng dần trở thành người họ muốn có bên cạnh trong cuộc sống.",
         "Và rồi, tại Florence, câu chuyện ấy đi đến một lời hẹn mới. Những giọt nước mắt đã rơi khi Quang ngỏ lời, anh ôm Mai vào lòng, và cô đã nói “đồng ý”. Sau những năm tháng từ bạn bè đến người yêu, họ chọn cùng nhau bước tiếp — lần này, với lời hẹn gắn bó trọn đời."
       ],
@@ -131,25 +127,27 @@ window.WEDDING_STORY = [
     },
     "photos": [
       {
-        "src": "assets/images/story-couple.jpg",
+        "src": "assets/images/chapter2-dreamcomestrue.JPEG",
+        "width": 260,
         "alt": {
           "vi": "Ảnh đôi minh họa cho hành trình đồng hành",
           "en": "Couple photo illustrating a shared chapter"
-        },
-        "caption": {
-          "vi": "Ảnh minh họa · thay bằng ảnh lời cầu hôn",
-          "en": "Placeholder · replace with photos from this chapter"
         }
       },
       {
-        "src": "assets/images/reveal-couple.jpg",
+        "src": "assets/images/story-couple.jpg",
+        "width": 450,
         "alt": {
           "vi": "Mai và Quang trong ảnh đôi có sẵn",
           "en": "Mai and Quang in an existing couple photo"
-        },
-        "caption": {
-          "vi": "Ảnh minh họa · thay bằng ảnh lời cầu hôn",
-          "en": "Placeholder · replace with photos from this chapter"
+        }
+      },
+      {
+        "src": "assets/images/story-couple.jpg",
+        "width": 450,
+        "alt": {
+          "vi": "Mai và Quang trong ảnh đôi có sẵn",
+          "en": "Mai and Quang in an existing couple photo"
         }
       }
     ],
@@ -157,15 +155,15 @@ window.WEDDING_STORY = [
   },
   {
     "id": "forever",
-    "cover": "assets/images/reveal-couple.jpg",
+    "cover": "assets/images/reveal-couple.PNG",
     "year": "2026",
     "date": {
-      "vi": "Chương tiếp theo",
-      "en": "Our next chapter"
+      "vi": "Một ngày trăm họ, một đời đôi ta",
+      "en": "One day for all to see, a lifetime of us"
     },
     "title": {
-      "vi": "Forever after",
-      "en": "Forever after"
+      "vi": "Happily ever after",
+      "en": "Happily ever after"
     },
     "summary": {
       "vi": "Cùng nhau bước vào hành trình mới, vun đắp một mái nhà. Mong có bạn ở đây để chung vui cùng chúng mình.",
@@ -187,25 +185,19 @@ window.WEDDING_STORY = [
     },
     "photos": [
       {
-        "src": "assets/images/reveal-couple.jpg",
+        "src": "assets/images/chapter2-dreamcomestrue.JPEG",
+        "width": 260,
         "alt": {
-          "vi": "Ảnh đôi minh họa cho chương mới",
-          "en": "Couple photo illustrating the next chapter"
-        },
-        "caption": {
-          "vi": "Ảnh minh họa · thay bằng ảnh hành trình về chung một nhà",
-          "en": "Placeholder · replace with photos from this chapter"
+          "vi": "Ảnh đôi minh họa cho hành trình đồng hành",
+          "en": "Couple photo illustrating a shared chapter"
         }
       },
       {
-        "src": "assets/images/story-couple.jpg",
+        "src": "assets/images/chapter2-dreamcomestrue.JPEG",
+        "width": 260,
         "alt": {
-          "vi": "Mai và Quang cùng khoe nhẫn cưới",
-          "en": "Mai and Quang showing their wedding rings"
-        },
-        "caption": {
-          "vi": "Ảnh minh họa · thay bằng ảnh hành trình về chung một nhà",
-          "en": "Placeholder · replace with photos from this chapter"
+          "vi": "Ảnh đôi minh họa cho hành trình đồng hành",
+          "en": "Couple photo illustrating a shared chapter"
         }
       }
     ],
