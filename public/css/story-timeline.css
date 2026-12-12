@@ -91,3 +91,19 @@
 
 /* Per-photo pixel widths remain contained by the responsive photo column. */
 .story-editorial-image{max-width:100%;margin-inline:auto}
+
+/* Mobile chapters: center each year and marker above its photograph and copy. */
+@media(max-width:899px){
+ .story-timeline{grid-template-columns:minmax(0,1fr);gap:40px;max-width:440px;margin-inline:auto;text-align:center}
+ .story-milestone{padding:60px 0 0}
+ .story-year{position:absolute;top:0;left:0;width:100%;margin:0;text-align:center}
+ .story-milestone:before,.story-milestone:last-child:before{display:block;left:0;right:0;top:40px;bottom:auto;width:auto;height:1px}
+ .story-milestone:after{left:calc(50% - 3.5px);top:37px}
+ .story-event{grid-template-columns:minmax(0,1fr);justify-items:center;gap:18px;padding:8px 8px 0;box-sizing:border-box;text-align:center}
+ .story-thumb{width:140px;height:170px;max-width:100%;border-radius:72px 72px 4px 4px;box-sizing:border-box}
+ .story-event-copy{width:100%;max-width:34ch;min-width:0}
+ .story-date{margin-bottom:6px}
+ .story-title{font-size:22px;line-height:1.35;text-wrap:balance;overflow-wrap:break-word}
+ .story-summary{font-size:16px;line-height:1.7}
+ .story-open-label{margin-top:14px}
+}
