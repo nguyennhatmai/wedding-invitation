@@ -81,7 +81,9 @@
         if (typeof photo.width === 'number' && Number.isFinite(photo.width) && photo.width > 0) {
           image.style.width = `${photo.width}px`;
         }
-        image.src = photo.src; image.alt = translated(photo.alt); image.loading = 'lazy';
+        image.src = photo.src; image.alt = translated(photo.alt);
+        image.loading = i === 0 ? 'eager' : 'lazy'; image.decoding = 'async';
+        if (i === 0) image.fetchPriority = 'high';
         figure.append(image);
         const caption = translated(photo.caption);
         if (caption) figure.append(make('figcaption', 'story-editorial-caption', caption));
@@ -100,7 +102,7 @@
     select('.story-event-next').textContent = copy('Chương tiếp', 'Next chapter');
     select('.story-event-prev').disabled = eventIndex === 0;
     select('.story-event-next').disabled = eventIndex === events.length - 1;
-    renderPhoto();
+    // Editorial photos are already rendered; do not fetch the hidden legacy gallery.
   }
   function open(index, trigger) {
     eventIndex = index; photoIndex = 0; returnFocus = trigger; renderDialog();
