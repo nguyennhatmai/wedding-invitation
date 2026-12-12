@@ -29,6 +29,17 @@ window.WEDDING_STORY = [
     },
     "photos": [
       {
+        "src": "assets/images/chapter-1-quang.webp",
+        "alt": {
+          "vi": "Quang mặc áo sơ mi sọc, cầm áo khoác bên cột đá",
+          "en": "Quang in a striped shirt, holding a jacket beside a stone column"
+        },
+        "caption": {
+          "vi": "Quang",
+          "en": "Quang"
+        }
+      },
+      {
         "src": "assets/images/story-couple.jpg",
         "alt": {
           "vi": "Ảnh có sẵn của Mai và Quang, dùng minh họa",
