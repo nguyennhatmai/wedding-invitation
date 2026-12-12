@@ -30,25 +30,15 @@ window.WEDDING_STORY = [
     "photos": [
       {
         "src": "assets/images/chapter-1-quang-v2.webp",
+        "width": 60,
         "alt": {
           "vi": "Quang mặc áo sơ mi sọc, cầm áo khoác bên cột đá",
           "en": "Quang in a striped shirt, holding a jacket beside a stone column"
-        },
-        "caption": {
-          "vi": "Quang",
-          "en": "Quang"
         }
-      },
-      {
-        "src": "assets/images/story-couple.jpg",
-        "alt": {
-          "vi": "Ảnh có sẵn của Mai và Quang, dùng minh họa",
-          "en": "Existing photo of Mai and Quang, used as a placeholder"
-        },
-        "caption": {
-          "vi": "Ảnh minh họa · thay bằng ảnh lần đầu gặp nhau",
-          "en": "Placeholder · replace with photos from this chapter"
-        }
+        // "caption": {
+        //   "vi": "Quang",
+        //   "en": "Quang"
+        // }
       },
       {
         "src": "assets/images/reveal-couple.jpg",
