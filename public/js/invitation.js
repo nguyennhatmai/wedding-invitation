@@ -96,10 +96,15 @@ canvas.onpointermove=e=>{
 };
 canvas.onpointerup=canvas.onpointercancel=canvas.onlostpointercapture=()=>{down=false;prev=null};
 document.querySelector('#reveal').addEventListener('click',reveal);
-document.querySelectorAll('.langs button').forEach(b=>b.addEventListener('click',()=>{
- document.body.dataset.lang=b.dataset.lang;document.documentElement.lang=b.dataset.lang==='en'?'en':'vi';
- document.querySelectorAll('.langs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
-}));
+const languageButtons=document.querySelectorAll('.langs button');
+function setInvitationLanguage(value){
+ const language=value==='en'?'en':'vi';
+ document.body.dataset.lang=language;
+ document.documentElement.lang=language;
+ languageButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.lang===language)));
+}
+setInvitationLanguage(new URLSearchParams(location.search).get('lang'));
+languageButtons.forEach(button=>button.addEventListener('click',()=>setInvitationLanguage(button.dataset.lang)));
 document.querySelector('#again').addEventListener('click',()=>{
  session++;clearTimeout(revealTimer);clearTimeout(openTimer);clearTimeout(coverTimer);
  document.body.classList.remove('photo-revealed','opened-page');
