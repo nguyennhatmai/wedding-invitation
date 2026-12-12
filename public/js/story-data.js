@@ -19,36 +19,29 @@ window.WEDDING_STORY = [
     },
     "paragraphs": {
       "vi": [
-        "Mai và Quang gặp nhau lần đầu trong một lớp tiếng Anh, khi buổi học đang diễn ra thì có một “vị khách” ghé vào học ké. Tưởng chỉ là một lần tình cờ, vậy mà sau đó cả hai lại gặp nhau trong lớp lập trình Alice, rồi mới phát hiện mình cùng học ngành Khoa học máy tính.",
-        "Từ những lần chạm mặt ấy, Mai và Quang trở thành bạn bè, cùng đi qua những môn học khó nhằn, những giờ thực hành dài và biết bao kỷ niệm thời sinh viên. Khi ấy, chẳng ai biết rằng người bạn ngồi cùng lớp sẽ có ngày trở thành người cùng mình đi tiếp những chặng đường sau này."
+        "Mai và Quang gặp nhau lần đầu trong một lớp tiếng Anh, khi buổi học đang diễn ra thì có một “vị khách” ghé vào học ké. Đó là một cuộc gặp bình thường giữa những ngày đầu đại học, chẳng ai ngờ người vừa xuất hiện sẽ có ngày trở thành một phần đặc biệt trong cuộc đời người kia. Tưởng chỉ tình cờ gặp một lần rồi thôi, vậy mà sau đó cả hai lại học chung lớp lập trình Alice, rồi mới phát hiện mình cùng theo ngành Khoa học máy tính. Từ một gương mặt thoáng quen trong lớp tiếng Anh, người kia dần trở thành một người bạn thường gặp giữa giảng đường. Những lần chạm mặt nối tiếp nhau, những câu chuyện cũng có thêm lý do để bắt đầu. Giữa bao điều mới mẻ của quãng đời sinh viên, tình bạn ấy cứ tự nhiên lớn lên, khi cả hai còn chưa biết phía trước sẽ có bao nhiêu chặng đường chung.",
+        "Từ những cuộc gặp tình cờ ấy, Mai và Quang cùng đi qua những môn học khó nhằn, những giờ thực hành dài và biết bao kỷ niệm thời sinh viên. Những bài tập, những lần cùng tìm lời giải và những câu chuyện bên lề giờ học dần trở thành một phần ký ức chung của hai người. Khi ấy, họ ở bên nhau dưới tư cách bạn bè, cùng học hỏi và trưởng thành giữa những tháng năm đại học. Chẳng ai biết rằng nhiều năm sau, khi giảng đường đã trở thành kỷ niệm và mỗi người đã đi qua những ngã rẽ riêng, người bạn năm nào vẫn sẽ ở đó — để cùng nhau viết tiếp một câu chuyện khác."
       ],
       "en": [
-        "Mai and Quang first met in an English class, when an unexpected “guest” dropped in to join the lesson. What seemed like a chance encounter led to another meeting in their Alice programming class, where they discovered they were both studying Computer Science.",
-        "From those encounters, a friendship grew. Together, they navigated challenging courses, long practical sessions, and countless memories of university life. Back then, neither of them knew that the friend sitting in the same classroom would one day become the person they would share the rest of their journey with."
+        "Mai and Quang first met in an English class, when an unexpected “guest” dropped in to join the lesson. It was an ordinary encounter in those early days of university, with neither imagining that the person who had just appeared would one day become such a special part of the other’s life. What seemed like a one-off meeting led to another in their Alice programming class, where they discovered they were both studying Computer Science. A vaguely familiar face from English class gradually became a friend they would often see around campus. Each encounter gave them another reason to talk, and amid all the new experiences of university life, their friendship grew naturally. Neither knew how many paths they would eventually walk together.",
+        "From those chance encounters, Mai and Quang went on to share challenging courses, long practical sessions, and countless memories of student life. Assignments, attempts to work through difficult problems, and conversations between classes slowly became part of their shared history. Back then, they were simply friends, learning and growing alongside each other throughout their university years. Neither knew that years later, after those classrooms had become memories and life had taken them down separate paths, that same friend would still be there — ready to write a different kind of story together."
       ]
     },
     "photos": [
       {
         "src": "assets/images/chapter-1-quang-v2.webp",
-        "width": 60,
+        "width": 250,
         "alt": {
           "vi": "Quang mặc áo sơ mi sọc, cầm áo khoác bên cột đá",
           "en": "Quang in a striped shirt, holding a jacket beside a stone column"
         }
-        // "caption": {
-        //   "vi": "Quang",
-        //   "en": "Quang"
-        // }
       },
       {
-        "src": "assets/images/reveal-couple.jpg",
+        "src": "assets/images/story-couple.jpg",
+        "width": 310,
         "alt": {
           "vi": "Ảnh có sẵn của Mai và Quang, dùng minh họa",
           "en": "Existing photo of Mai and Quang, used as a placeholder"
-        },
-        "caption": {
-          "vi": "Ảnh minh họa · thay bằng ảnh lần đầu gặp nhau",
-          "en": "Placeholder · replace with photos from this chapter"
         }
       }
     ]
