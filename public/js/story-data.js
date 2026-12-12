@@ -29,7 +29,7 @@ window.WEDDING_STORY = [
     },
     "photos": [
       {
-        "src": "assets/images/chapter-1-quang.webp",
+        "src": "assets/images/chapter-1-quang-v2.webp",
         "alt": {
           "vi": "Quang mặc áo sơ mi sọc, cầm áo khoác bên cột đá",
           "en": "Quang in a striped shirt, holding a jacket beside a stone column"
