@@ -127,27 +127,27 @@ window.WEDDING_STORY = [
     },
     "photos": [
       {
-        "src": "assets/images/chapter2-dreamcomestrue-optimized.webp",
+        "src": "assets/images/chapter3-1.webp",
         "width": 260,
         "alt": {
-          "vi": "Ảnh đôi minh họa cho hành trình đồng hành",
-          "en": "Couple photo illustrating a shared chapter"
+          "vi": "Cô dâu đội voan ren tựa trán vào chú rể, tay cầm bó hoa trắng",
+          "en": "The bride in a lace veil resting her forehead against the groom’s, holding a white bouquet"
         }
       },
       {
-        "src": "assets/images/story-couple-optimized.webp",
+        "src": "assets/images/chapter3-2.webp",
         "width": 450,
         "alt": {
-          "vi": "Mai và Quang trong ảnh đôi có sẵn",
-          "en": "Mai and Quang in an existing couple photo"
+          "vi": "Mai và Quang tựa trán vào nhau, bàn tay khoe chiếc nhẫn cầu hôn",
+          "en": "Mai and Quang leaning their foreheads together, her hand showing the engagement ring"
         }
       },
       {
-        "src": "assets/images/story-couple-optimized.webp",
+        "src": "assets/images/chapter3-3.webp",
         "width": 450,
         "alt": {
-          "vi": "Mai và Quang trong ảnh đôi có sẵn",
-          "en": "Mai and Quang in an existing couple photo"
+          "vi": "Chú rể nắm tay cô dâu, chiếc nhẫn cầu hôn bên bó hoa cưới",
+          "en": "The groom holding the bride’s hand, her engagement ring beside the bridal bouquet"
         }
       }
     ],
