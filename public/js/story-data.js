@@ -185,19 +185,19 @@ window.WEDDING_STORY = [
     },
     "photos": [
       {
-        "src": "assets/images/chapter2-dreamcomestrue-optimized.webp",
+        "src": "assets/images/chapter-4-full-length.webp",
         "width": 260,
         "alt": {
-          "vi": "Ảnh đôi minh họa cho hành trình đồng hành",
-          "en": "Couple photo illustrating a shared chapter"
+          "vi": "Mai và Quang đứng đối diện nhau trong ánh nắng bên cửa sổ",
+          "en": "Mai and Quang facing each other in warm window light"
         }
       },
       {
-        "src": "assets/images/chapter2-dreamcomestrue-optimized.webp",
+        "src": "assets/images/chapter-4-embrace.webp",
         "width": 260,
         "alt": {
-          "vi": "Ảnh đôi minh họa cho hành trình đồng hành",
-          "en": "Couple photo illustrating a shared chapter"
+          "vi": "Mai ôm Quang từ phía sau bên bó hoa cưới",
+          "en": "Mai embracing Quang from behind beside their wedding bouquet"
         }
       }
     ],
