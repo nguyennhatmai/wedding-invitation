@@ -50,10 +50,10 @@ if(invitationPronoun||invitationSelf){
 
 
 if(invitationVersion==='g'){
- const groomTimes=['16:00','16:30',displayedEventHour,'18:00'];
- const groomLabels=['Đón khách','Lễ thành hôn','Tiệc cưới','Kết thúc'];
- const groomEnglish=['Guest arrival','Wedding ceremony','Wedding reception','Farewell'];
- document.querySelectorAll('.wedding-timeline li').forEach((item,i)=>{item.querySelector('h3 .vi').textContent=groomLabels[i];item.querySelector('h3 .en').textContent=groomEnglish[i]});
+ const groomTimes=['16:00','16:30',displayedEventHour];
+ const groomLabels=['Đón khách','Lễ thành hôn','Tiệc cưới'];
+ const groomEnglish=['Guest arrival','Wedding ceremony','Wedding reception'];
+ document.querySelectorAll('.wedding-timeline li').forEach((item,i)=>{if(i>=groomLabels.length){item.remove();return}item.querySelector('h3 .vi').textContent=groomLabels[i];item.querySelector('h3 .en').textContent=groomEnglish[i]});
  document.querySelectorAll('.wedding-timeline .timeline-time').forEach((time,i)=>{time.querySelectorAll('.vi,.en').forEach(label=>label.textContent=groomTimes[i])});
  document.querySelector('.timeline-section .section-subtitle .vi').textContent='Lịch trình tiệc cưới nhà trai';
  document.querySelector('.timeline-section .section-subtitle .en').textContent="Groom’s wedding celebration";
