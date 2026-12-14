@@ -42,8 +42,8 @@
           <option value="en">English</option>
         </select>
       </label>
-      <label class="wide">Giờ khai tiệc (bắt buộc) <span class="muted">Nhập giờ khai tiệc cho thiệp này · Nhà gái thường 10:00 · Nhà trai thường 16:30</span>
-        <input type="time" name="receptionTime" required>
+      <label class="wide">Giờ khai tiệc <span class="muted">Để trống để dùng giờ mặc định · Nhà gái 10:00 · Nhà trai 16:30</span>
+        <input type="text" name="receptionTime" placeholder="HH:MM (không bắt buộc)" pattern="([01][0-9]|2[0-3]):[0-5][0-9]" maxlength="5" title="Nhập giờ theo dạng HH:MM, ví dụ 12:30, hoặc để trống để dùng giờ mặc định.">
       </label>
       <label>Xưng hô <span class="muted">(thay "bạn" trên toàn thiệp; chỉ cho lời mời bạn bè)</span>
         <input name="pronoun" maxlength="30" placeholder="bạn" list="pronouns">

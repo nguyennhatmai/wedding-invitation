@@ -97,7 +97,7 @@
     const data = new FormData(form);
     const name = (bulkToggle.checked ? bulk.value.split('\n').find(s => s.trim()) : data.get('names')) || '';
     const p = $('#preview');
-    p.hidden = !name.trim() || !validTime(data.get('receptionTime'));
+    p.hidden = !name.trim();
     if (!p.hidden) p.textContent = 'Xem trước: ' + linkFor({ name: name.trim().slice(0, 80), side: data.get('side'), audience: data.get('audience'), pronoun: (data.get('pronoun') || '').trim(), self: (data.get('self') || '').trim(), receptionTime: data.get('receptionTime'), language: data.get('language') });
   }
 
@@ -108,12 +108,6 @@
     const side = data.get('side'), audience = data.get('audience'), note = data.get('note') || '', pronoun = data.get('pronoun') || '', self = data.get('self') || '';
     const names = bulkToggle.checked ? bulk.value.split('\n') : [data.get('names')];
     const receptionTime = data.get('receptionTime'), language = data.get('language');
-    if (!validTime(receptionTime)) {
-      toast('Vui lòng nhập giờ khai tiệc hợp lệ.');
-      form.elements.receptionTime.focus();
-      form.elements.receptionTime.reportValidity();
-      return;
-    }
     const added = names.map(n => add(n, side, audience, note, pronoun, self, receptionTime, language)).filter(Boolean);
     if (!added.length) return;
     save(); render();
